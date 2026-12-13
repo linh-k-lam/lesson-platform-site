@@ -1,0 +1,3571 @@
+{
+ "org": {
+  "id": "dong-da",
+  "slug": "dong-da",
+  "name": {
+   "vi": "Bệnh viện Đa khoa Đống Đa",
+   "en": "Dong Da General Hospital"
+  },
+  "tagline": {
+   "vi": "Phòng Điều dưỡng – Đào tạo liên tục",
+   "en": "Nursing Department – Continuing education"
+  },
+  "defaultLocale": "vi",
+  "isPublic": false,
+  "theme": {
+   "brand": "#0077c0",
+   "brandDark": "#005e98",
+   "brandDeep": "#0b3a5c",
+   "brandTint": "#e8f3fb",
+   "background": "#f3f6f9",
+   "ink": "#1d2733",
+   "font": "\"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+   "logo": "logo.jpg",
+   "layout": "cards",
+   "radius": 12
+  }
+ },
+ "courses": [
+  {
+   "id": "bai-giang",
+   "position": 0,
+   "title": {
+    "vi": "Bài giảng",
+    "en": "Lectures"
+   },
+   "description": {
+    "vi": "Bài giảng gốc biên soạn từ PowerPoint, kèm bài kiểm tra 10 câu.",
+    "en": "Original lectures from slides, each with a 10-question quiz."
+   }
+  },
+  {
+   "id": "cap-nhat",
+   "position": 1,
+   "title": {
+    "vi": "Thư viện cập nhật",
+    "en": "Update library"
+   },
+   "description": {
+    "vi": "Chuyên đề cập nhật kiến thức và văn bản quy định.",
+    "en": "Topic updates on knowledge and regulations."
+   }
+  }
+ ],
+ "lessons": [
+  {
+   "id": "suy-ho-hap",
+   "courseId": "bai-giang",
+   "position": 0,
+   "image": "img/suy-ho-hap.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Suy hô hấp cấp – Chẩn đoán và xử trí",
+     "speaker": "ThS.BS Đinh Trọng Hiếu",
+     "summary": "Đại cương, nguyên nhân, nhận định, chẩn đoán và các phương thức hỗ trợ hô hấp.",
+     "sections": [
+      {
+       "heading": "Đại cương và phân loại",
+       "points": [
+        "Suy hô hấp cấp là tình trạng hệ thống hô hấp không đáp ứng được nhu cầu chuyển hóa của cơ thể.",
+        "Bài giảng phân nhóm: giảm oxy máu đơn thuần, tăng CO₂ máu và thể hỗn hợp.",
+        "Khí máu động mạch là căn cứ xác định rối loạn oxy hóa và thông khí."
+       ],
+       "figure": {
+        "src": "img/fig/shh-the.svg",
+        "caption": "Ba thể suy hô hấp theo khí máu động mạch"
+       }
+      },
+      {
+       "heading": "Nguyên nhân",
+       "points": [
+        "Nhóm thần kinh trung ương; hệ thần kinh – cơ; thành ngực và cơ hoành; màng phổi.",
+        "Tổn thương nhu mô phổi; đường dẫn khí; bệnh lý mạch phổi và các bệnh lý khác.",
+        "Cần tìm nguyên nhân để phối hợp điều trị nguyên nhân song song với hỗ trợ hô hấp."
+       ],
+       "figure": {
+        "src": "img/fig/shh-nguyen-nhan.svg",
+        "caption": "Các nhóm nguyên nhân suy hô hấp cấp"
+       }
+      },
+      {
+       "heading": "Nhận định và chẩn đoán",
+       "points": [
+        "Đánh giá khó thở, tần số và kiểu thở, tăng công thở, tím, vã mồ hôi.",
+        "Theo dõi mạch, huyết áp, nhịp tim, ý thức và dấu hiệu suy tuần hoàn đi kèm.",
+        "Cận lâm sàng trong slide gồm khí máu động mạch, X-quang phổi, điện tim và xét nghiệm theo tình huống."
+       ]
+      },
+      {
+       "heading": "Xử trí và hỗ trợ hô hấp",
+       "points": [
+        "Nguyên tắc: điều trị suy hô hấp cấp kết hợp điều trị nguyên nhân.",
+        "Đánh giá nhanh đường thở, khả năng thông khí và tình trạng cần can thiệp khẩn cấp; hỗ trợ đường thở và thông khí theo năng lực, quy trình được phê duyệt.",
+        "Bài giảng trình bày các dụng cụ oxy, thông khí không xâm nhập và thông khí xâm nhập; lựa chọn cần theo đánh giá lâm sàng và chỉ định bác sĩ."
+       ],
+       "figure": {
+        "src": "img/fig/shh-bac-thang.svg",
+        "caption": "Các mức hỗ trợ hô hấp – lựa chọn theo đánh giá lâm sàng và chỉ định"
+       }
+      }
+     ],
+     "activities": [
+      {
+       "type": "sort",
+       "title": "Xếp nguyên nhân vào đúng nhóm",
+       "groups": [
+        {
+         "name": "Hệ thần kinh – cơ",
+         "items": [
+          "Hội chứng Guillain-Barré",
+          "Nhược cơ"
+         ]
+        },
+        {
+         "name": "Màng phổi",
+         "items": [
+          "Tràn dịch màng phổi"
+         ]
+        },
+        {
+         "name": "Nhu mô phổi",
+         "items": [
+          "Viêm phổi"
+         ]
+        },
+        {
+         "name": "Mạch phổi",
+         "items": [
+          "Tắc động mạch phổi"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép phương tiện hỗ trợ hô hấp với mô tả",
+       "pairs": [
+        {
+         "a": "Liệu pháp oxy",
+         "b": "Canuyn mũi, mặt nạ oxy, mặt nạ Venturi"
+        },
+        {
+         "a": "Thông khí không xâm nhập",
+         "b": "Hỗ trợ qua mặt nạ mũi hoặc mũi-miệng"
+        },
+        {
+         "a": "Thông khí xâm nhập",
+         "b": "Thông khí qua đường thở nâng cao"
+        },
+        {
+         "a": "Khí máu động mạch",
+         "b": "Xác định rối loạn oxy hóa và thông khí"
+        }
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Suy hô hấp cấp",
+       "cards": [
+        {
+         "front": "Suy hô hấp cấp là gì?",
+         "back": "Hệ hô hấp không đáp ứng được nhu cầu chuyển hóa của cơ thể."
+        },
+        {
+         "front": "Ba thể suy hô hấp",
+         "back": "Giảm oxy máu đơn thuần – tăng CO₂ máu – thể hỗn hợp."
+        },
+        {
+         "front": "Dấu hiệu tăng công thở",
+         "back": "Thở nhanh, cánh mũi phập phồng, co kéo cơ hô hấp phụ, vã mồ hôi."
+        },
+        {
+         "front": "Rối loạn ý thức gặp gì?",
+         "back": "Lo lắng, vật vã, ngủ gà hoặc hôn mê – dấu hiệu nặng."
+        },
+        {
+         "front": "Nguyên tắc xử trí",
+         "back": "Điều trị suy hô hấp song song với điều trị nguyên nhân."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "S8v7ztnAK1A",
+       "title": "Hướng dẫn quy trình thở oxy – phần 1: chuẩn bị",
+       "channel": "Y Học Và Đời Sống",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "j5BVo37tnQs",
+       "title": "Thông khí không xâm nhập",
+       "channel": "Bạch Mai Y học trực tuyến",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "LhFVr1BDXgw",
+       "title": "Khác biệt giữa thở máy xâm nhập và không xâm nhập",
+       "channel": "Bệnh viện Đa khoa Tâm Anh",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "Amje4OxYS9I",
+       "title": "Khí máu: suy hô hấp type 1 và type 2",
+       "channel": "Geeky Medics",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "YLB0BYq0JjQ",
+       "title": "Giving Supplemental Oxygen",
+       "channel": "CU Basic Emergency Care",
+       "lang": "en"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Theo bài giảng, suy hô hấp cấp là tình trạng nào?",
+       "options": [
+        "Hệ hô hấp không đáp ứng nhu cầu chuyển hóa",
+        "Chỉ có ho kéo dài",
+        "Chỉ có đau ngực",
+        "Chỉ có sốt cao"
+       ],
+       "answer": 0,
+       "explain": "Định nghĩa nằm ở phần Đại cương."
+      },
+      {
+       "q": "Ba nhóm suy hô hấp được nêu trong bài là gì?",
+       "options": [
+        "Cấp, bán cấp, mạn",
+        "Giảm oxy máu, tăng CO₂ máu, thể hỗn hợp",
+        "Nhẹ, vừa, nặng",
+        "Trên, giữa, dưới"
+       ],
+       "answer": 1,
+       "explain": "Bài giảng phân loại theo rối loạn oxy và CO₂."
+      },
+      {
+       "q": "Phương tiện cận lâm sàng được nêu để xác định suy hô hấp là gì?",
+       "options": [
+        "Điện não đồ",
+        "Khí máu động mạch",
+        "Nội soi dạ dày",
+        "Siêu âm ổ bụng"
+       ],
+       "answer": 1,
+       "explain": "Khí máu động mạch giúp đánh giá PaO₂ và PaCO₂."
+      },
+      {
+       "q": "Dấu hiệu nào gợi ý tăng công thở?",
+       "options": [
+        "Cánh mũi phập phồng và sử dụng cơ hô hấp phụ",
+        "Da khô đơn thuần",
+        "Đau khớp",
+        "Tiểu nhiều"
+       ],
+       "answer": 0,
+       "explain": "Bài giảng mô tả tăng công thở cùng thở nhanh, vã mồ hôi."
+      },
+      {
+       "q": "Rối loạn ý thức trong suy hô hấp có thể biểu hiện thế nào?",
+       "options": [
+        "Chỉ buồn ngủ sau ăn",
+        "Lo lắng, vật vã, ngủ gà hoặc hôn mê",
+        "Chỉ đau bụng",
+        "Chỉ ngứa da"
+       ],
+       "answer": 1,
+       "explain": "Rối loạn thần kinh và ý thức là dấu hiệu nặng được nêu."
+      },
+      {
+       "q": "Nhóm nguyên nhân nào thuộc hệ thần kinh – cơ?",
+       "options": [
+        "Hội chứng Guillain-Barré và nhược cơ",
+        "Tràn dịch màng phổi",
+        "Viêm phổi",
+        "Tắc động mạch phổi"
+       ],
+       "answer": 0,
+       "explain": "Đây là các ví dụ trong slide nguyên nhân."
+      },
+      {
+       "q": "Nguyên tắc xử trí suy hô hấp cấp trong bài là gì?",
+       "options": [
+        "Chỉ điều trị triệu chứng",
+        "Kết hợp điều trị suy hô hấp và nguyên nhân",
+        "Chờ tự hồi phục",
+        "Chỉ dùng kháng sinh"
+       ],
+       "answer": 1,
+       "explain": "Slide xử trí nêu rõ hai hướng song song."
+      },
+      {
+       "q": "Bài giảng liệt kê phương tiện nào trong liệu pháp oxy?",
+       "options": [
+        "Canuyn mũi và mặt nạ oxy",
+        "Máy khí dung mũi đơn thuần",
+        "Máy đo đường huyết",
+        "Máy điện tim"
+       ],
+       "answer": 0,
+       "explain": "Các dụng cụ oxy được trình bày gồm canuyn, mặt nạ và Venturi."
+      },
+      {
+       "q": "Thông khí không xâm nhập hỗ trợ người bệnh qua phương tiện nào?",
+       "options": [
+        "Mặt nạ mũi hoặc mũi-miệng",
+        "Ống thông dạ dày",
+        "Ống dẫn lưu màng phổi",
+        "Băng ép"
+       ],
+       "answer": 0,
+       "explain": "Định nghĩa trong slide thông khí nhân tạo không xâm nhập."
+      },
+      {
+       "q": "Khi học và thực hành xử trí suy hô hấp, cần ưu tiên điều gì?",
+       "options": [
+        "Tự chọn thiết bị theo cảm tính",
+        "Theo đánh giá lâm sàng, chỉ định và quy trình bệnh viện",
+        "Chỉ dựa vào một chỉ số SpO₂",
+        "Trì hoãn báo động"
+       ],
+       "answer": 1,
+       "explain": "Các phương thức hỗ trợ cần được lựa chọn theo tình trạng và quy trình chuyên môn."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ngung-tuan-hoan",
+   "courseId": "bai-giang",
+   "position": 1,
+   "image": "img/ngung-tuan-hoan.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Cấp cứu ngừng tuần hoàn ở người lớn",
+     "speaker": "ThS.BS Đinh Trọng Hiếu",
+     "summary": "Nhận biết ngừng tuần hoàn, chuỗi sinh tồn, hồi sinh tim phổi và chăm sóc sau cấp cứu.",
+     "sections": [
+      {
+       "heading": "Đại cương và nhận biết",
+       "points": [
+        "Ngừng tuần hoàn là trạng thái ngừng cung cấp máu cho cơ thể, đe dọa các cơ quan quan trọng.",
+        "Bài giảng nêu các dấu hiệu nhận biết: mất ý thức đột ngột, ngừng thở và mất mạch cảnh/bẹn.",
+        "Kích hoạt hệ thống cấp cứu khẩn cấp và huy động hỗ trợ ngay khi nghi ngờ."
+       ],
+       "figure": {
+        "src": "img/fig/ntn-nhan-biet.svg",
+        "caption": "Nhận biết ngừng tuần hoàn và kích hoạt cấp cứu"
+       }
+      },
+      {
+       "heading": "Chuỗi sinh tồn và hồi sinh tim phổi",
+       "points": [
+        "Bài giảng nhấn mạnh nhận biết sớm, kích hoạt cấp cứu và tiến hành hồi sinh tim phổi sớm.",
+        "Trình tự được trình bày là C-A-B.",
+        "Các điểm ép tim trong slide: tần số 100–120 lần/phút, độ sâu khoảng 5 cm ở người lớn, lồng ngực nảy lại hoàn toàn và hạn chế gián đoạn."
+       ],
+       "figure": {
+        "src": "img/fig/ntn-cpr.svg",
+        "caption": "Ép tim chất lượng cao – các thông số chính"
+       }
+      },
+      {
+       "heading": "Hô hấp và hồi sinh nâng cao",
+       "points": [
+        "Bài giảng trình bày hỗ trợ hô hấp, đường thở nâng cao và thông khí khi có đường thở hỗ trợ.",
+        "Phá rung sớm khi có chỉ định và thiết bị phù hợp là nội dung trọng tâm.",
+        "Thuốc và các can thiệp hồi sinh nâng cao phải do nhân viên được đào tạo thực hiện theo phác đồ hiện hành."
+       ]
+      },
+      {
+       "heading": "Sau ngừng tuần hoàn",
+       "points": [
+        "Slide kết luận nhấn mạnh chăm sóc sau ngừng tuần hoàn.",
+        "Cần ghi nhận diễn biến, phối hợp nhóm và bàn giao đầy đủ.",
+        "Sử dụng phiên bản quy trình hồi sinh tim phổi hiện hành của bệnh viện khi thực hành."
+       ]
+      }
+     ],
+     "activities": [
+      {
+       "type": "order",
+       "title": "Sắp xếp trình tự hồi sinh tim phổi (C-A-B)",
+       "items": [
+        "C – Ép tim (Circulation)",
+        "A – Khai thông đường thở (Airway)",
+        "B – Thông khí (Breathing)"
+       ]
+      },
+      {
+       "type": "order",
+       "title": "Sắp xếp hành động khi gặp người nghi ngừng tuần hoàn",
+       "items": [
+        "Nhận biết: mất ý thức, ngừng thở, mất mạch",
+        "Kích hoạt hệ thống cấp cứu, huy động hỗ trợ",
+        "Bắt đầu ép tim ngay",
+        "Phá rung sớm khi có chỉ định và thiết bị",
+        "Chăm sóc sau ngừng tuần hoàn, ghi nhận và bàn giao"
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép thông số ép tim chất lượng cao",
+       "pairs": [
+        {
+         "a": "Tần số ép tim",
+         "b": "100–120 lần/phút"
+        },
+        {
+         "a": "Độ sâu ở người lớn",
+         "b": "Khoảng 5 cm"
+        },
+        {
+         "a": "Tỷ lệ khi chưa có đường thở hỗ trợ",
+         "b": "30 ép tim : 2 thông khí"
+        },
+        {
+         "a": "Giữa các lần ép",
+         "b": "Để lồng ngực nảy lại hoàn toàn"
+        }
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Ngừng tuần hoàn",
+       "cards": [
+        {
+         "front": "Ngừng tuần hoàn là gì?",
+         "back": "Trạng thái ngừng cung cấp máu cho cơ thể, đe dọa các cơ quan quan trọng."
+        },
+        {
+         "front": "3 dấu hiệu nhận biết",
+         "back": "Mất ý thức đột ngột – ngừng thở – mất mạch cảnh/bẹn."
+        },
+        {
+         "front": "Trình tự hồi sinh",
+         "back": "C-A-B: ép tim – đường thở – thông khí."
+        },
+        {
+         "front": "Trọng tâm hồi sinh nâng cao",
+         "back": "Phá rung sớm khi có chỉ định và thiết bị phù hợp."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "iM_CCYprFlw",
+       "title": "Hướng dẫn kỹ thuật ép tim ngoài lồng ngực",
+       "channel": "Báo Sức khỏe & Đời sống",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "Ei1UsHqtUvo",
+       "title": "Hô hấp nhân tạo cho người lớn",
+       "channel": "Bệnh viện Hoàn Mỹ Đà Nẵng",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "g2pODfEEJiU",
+       "title": "Hands-Only CPR với AED (tiếng Việt)",
+       "channel": "American Heart Association",
+       "lang": "vi"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Ngừng tuần hoàn được mô tả là trạng thái nào?",
+       "options": [
+        "Ngừng cung cấp máu cho cơ thể",
+        "Tăng thân nhiệt",
+        "Tăng huyết áp đơn thuần",
+        "Đau ngực thoáng qua"
+       ],
+       "answer": 0,
+       "explain": "Định nghĩa nằm trong phần Đại cương."
+      },
+      {
+       "q": "Dấu hiệu nhận biết ngừng tuần hoàn được nêu trong bài gồm gì?",
+       "options": [
+        "Mất ý thức đột ngột, ngừng thở, mất mạch",
+        "Ho và sốt",
+        "Đau bụng và nôn",
+        "Phù hai chân"
+       ],
+       "answer": 0,
+       "explain": "Đây là nhóm dấu hiệu slide nhận biết."
+      },
+      {
+       "q": "Khi nghi ngờ ngừng tuần hoàn, hành động hệ thống cần làm sớm là gì?",
+       "options": [
+        "Kích hoạt hệ thống cấp cứu khẩn cấp",
+        "Chờ người bệnh tự tỉnh",
+        "Chỉ ghi hồ sơ",
+        "Đưa người bệnh đi chụp phim trước"
+       ],
+       "answer": 0,
+       "explain": "Slide nhấn mạnh nhận biết và kích hoạt ngay hệ thống cấp cứu."
+      },
+      {
+       "q": "Trình tự hồi sinh tim phổi được bài giảng trình bày là gì?",
+       "options": [
+        "A-B-C",
+        "C-A-B",
+        "B-C-A",
+        "A-C-B"
+       ],
+       "answer": 1,
+       "explain": "Slide ghi rõ trình tự C-A-B."
+      },
+      {
+       "q": "Tần số ép tim được nêu trong slide là bao nhiêu?",
+       "options": [
+        "60–80 lần/phút",
+        "80–90 lần/phút",
+        "100–120 lần/phút",
+        "Trên 150 lần/phút"
+       ],
+       "answer": 2,
+       "explain": "Thông số được trình bày tại phần ép tim."
+      },
+      {
+       "q": "Độ sâu ép tim ở người lớn theo slide là khoảng bao nhiêu?",
+       "options": [
+        "2 cm",
+        "3 cm",
+        "5 cm",
+        "8 cm"
+       ],
+       "answer": 2,
+       "explain": "Slide nêu nhấn mạnh ít nhất khoảng 1/3 đường kính trước-sau lồng ngực, tương ứng khoảng 5 cm."
+      },
+      {
+       "q": "Điều gì cần xảy ra giữa các lần ép tim?",
+       "options": [
+        "Lồng ngực nảy lên hoàn toàn",
+        "Giữ lồng ngực luôn bị ép",
+        "Tăng tối đa gián đoạn",
+        "Không cần quan tâm"
+       ],
+       "answer": 0,
+       "explain": "Bài giảng nhấn mạnh để lồng ngực nở hoàn toàn."
+      },
+      {
+       "q": "Theo slide, khi chưa có đường thở hỗ trợ, tỷ lệ ép tim – thông khí là bao nhiêu?",
+       "options": [
+        "15:1",
+        "30:2",
+        "5:1",
+        "10:2"
+       ],
+       "answer": 1,
+       "explain": "Thông số này được nêu ở phần ép tim."
+      },
+      {
+       "q": "Yếu tố nào được nhấn mạnh trong hồi sinh nâng cao?",
+       "options": [
+        "Phá rung sớm khi có chỉ định và thiết bị phù hợp",
+        "Chỉ dùng thuốc, không ép tim",
+        "Chờ đủ xét nghiệm",
+        "Không cần phối hợp nhóm"
+       ],
+       "answer": 0,
+       "explain": "Bài giảng nhấn mạnh sốc điện sớm nếu nhịp phù hợp."
+      },
+      {
+       "q": "Sau ngừng tuần hoàn, nội dung chăm sóc nào được đề cập trong kết luận?",
+       "options": [
+        "Chăm sóc sau ngừng tuần hoàn",
+        "Chỉ cho ăn ngay",
+        "Ngừng theo dõi",
+        "Không cần bàn giao"
+       ],
+       "answer": 0,
+       "explain": "Chăm sóc sau ngừng tuần hoàn là một nội dung kết luận."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cham-soc-vet-thuong",
+   "courseId": "bai-giang",
+   "position": 2,
+   "image": "img/cham-soc-vet-thuong.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Chăm sóc người bệnh có vết thương",
+     "speaker": "CNĐD Lê Thúy Hòa",
+     "summary": "Phân loại, quá trình liền thương, nhận định, thay băng và theo dõi vết thương.",
+     "sections": [
+      {
+       "heading": "Phân loại và quá trình liền thương",
+       "points": [
+        "Slide phân loại vết thương theo nguyên nhân và tính chất: sạch, sạch có nguy cơ nhiễm khuẩn, nhiễm khuẩn và bẩn.",
+        "Quá trình liền thương gồm cầm máu, viêm, tăng sinh và trưởng thành/tái tạo.",
+        "Các giai đoạn có thời gian và đặc điểm khác nhau; cần đánh giá tiến triển thay vì chỉ nhìn một thời điểm."
+       ],
+       "figure": {
+        "src": "img/fig/vt-lien-thuong.svg",
+        "caption": "Bốn giai đoạn liền thương"
+       }
+      },
+      {
+       "heading": "Nhận định vết thương",
+       "points": [
+        "Nhận định tổng quát: thời điểm xuất hiện, bệnh lý nền, thuốc đang dùng, dinh dưỡng, vệ sinh, khả năng tự chăm sóc và xét nghiệm liên quan.",
+        "Nhận định tại chỗ: nguyên nhân, vị trí, kích thước, đường hầm/lỗ rò, nền vết thương, dịch tiết, bờ và da xung quanh.",
+        "Bài giảng giới thiệu Bates-Jensen, Braden, PUSH, công cụ bàn chân đái tháo đường và Wagner."
+       ],
+       "figure": {
+        "src": "img/fig/vt-nhan-dinh.svg",
+        "caption": "Nhận định tổng quát và tại chỗ"
+       }
+      },
+      {
+       "heading": "Nguyên tắc và quy trình thay băng",
+       "points": [
+        "Mục đích: đánh giá vết thương, làm sạch/thấm hút dịch và hỗ trợ phòng ngừa nhiễm khuẩn.",
+        "Nguyên tắc: vô khuẩn dụng cụ và tay; làm vết thương sạch trước, bẩn sau; thao tác nhẹ nhàng; che phủ phù hợp.",
+        "Quy trình gồm chuẩn bị người bệnh, chuẩn bị dụng cụ, thực hiện chăm sóc và đánh giá sau can thiệp."
+       ],
+       "figure": {
+        "src": "img/fig/vt-thay-bang.svg",
+        "caption": "Quy trình thay băng – sạch trước, bẩn sau"
+       }
+      },
+      {
+       "heading": "Theo dõi và hỗ trợ liền thương",
+       "points": [
+        "Theo dõi dịch tiết, dấu hiệu nhiễm trùng, mô nền, bờ và da xung quanh.",
+        "Đánh giá hiệu quả can thiệp và điều chỉnh kế hoạch chăm sóc.",
+        "Slide nhấn mạnh dinh dưỡng đầy đủ, cung cấp protein, vitamin và nước phù hợp tình trạng người bệnh."
+       ]
+      }
+     ],
+     "activities": [
+      {
+       "type": "order",
+       "title": "Sắp xếp các giai đoạn liền thương",
+       "items": [
+        "Cầm máu",
+        "Viêm",
+        "Tăng sinh",
+        "Trưởng thành / tái tạo"
+       ]
+      },
+      {
+       "type": "sort",
+       "title": "Nhận định tổng quát hay tại chỗ?",
+       "groups": [
+        {
+         "name": "Nhận định tổng quát",
+         "items": [
+          "Bệnh lý nền",
+          "Thuốc đang dùng",
+          "Dinh dưỡng",
+          "Khả năng tự chăm sóc"
+         ]
+        },
+        {
+         "name": "Nhận định tại chỗ",
+         "items": [
+          "Kích thước",
+          "Nền vết thương",
+          "Dịch tiết",
+          "Bờ và da xung quanh"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "order",
+       "title": "Sắp xếp quy trình thay băng",
+       "items": [
+        "Chuẩn bị người bệnh",
+        "Chuẩn bị dụng cụ",
+        "Thực hiện chăm sóc (sạch trước, bẩn sau)",
+        "Đánh giá sau can thiệp"
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Vết thương",
+       "cards": [
+        {
+         "front": "4 loại vết thương theo tính chất",
+         "back": "Sạch – sạch có nguy cơ nhiễm khuẩn – nhiễm khuẩn – bẩn."
+        },
+        {
+         "front": "Mục đích thay băng",
+         "back": "Đánh giá vết thương, làm sạch/thấm hút dịch, hỗ trợ phòng nhiễm khuẩn."
+        },
+        {
+         "front": "Thang đánh giá nguy cơ loét tì đè",
+         "back": "Braden."
+        },
+        {
+         "front": "Hỗ trợ liền thương",
+         "back": "Dinh dưỡng đầy đủ: protein, vitamin và nước phù hợp."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "9vMYvgDR_EQ",
+       "title": "Kỹ thuật thay băng rửa vết thương và cắt chỉ",
+       "channel": "Điều Dưỡng Xanh",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "7SWe6pG0XY8",
+       "title": "Thay băng vết thương có chỉ khâu mũi đơn",
+       "channel": "Điều Dưỡng FYR",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "bRZG6q-y1tM",
+       "title": "Thay băng vết thương có chỉ khâu dưới da",
+       "channel": "Điều Dưỡng FYR",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "8h1M6z_oA58",
+       "title": "Aseptic Non-Touch Technique",
+       "channel": "EnglishMedEd – Virginia Allum",
+       "lang": "en"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Giai đoạn nào được nêu đầu tiên trong quá trình liền thương?",
+       "options": [
+        "Tăng sinh",
+        "Trưởng thành",
+        "Cầm máu",
+        "Tái tạo sẹo"
+       ],
+       "answer": 2,
+       "explain": "Slide liệt kê cầm máu trước viêm, tăng sinh và trưởng thành."
+      },
+      {
+       "q": "Giai đoạn viêm trong slide kéo dài khoảng bao lâu?",
+       "options": [
+        "4–6 ngày",
+        "1–2 năm",
+        "1 giờ",
+        "6 tháng"
+       ],
+       "answer": 0,
+       "explain": "Thời gian này được nêu tại slide giai đoạn cầm máu và viêm sưng."
+      },
+      {
+       "q": "Nội dung nào thuộc nhận định tổng quát người bệnh có vết thương?",
+       "options": [
+        "Chỉ giờ ăn",
+        "Chỉ màu băng",
+        "Chỉ kích thước giường",
+        "Bệnh lý nền và thuốc đang sử dụng"
+       ],
+       "answer": 3,
+       "explain": "Bài giảng liệt kê bệnh lý nền, thuốc, vệ sinh, dinh dưỡng và nhiều yếu tố khác."
+      },
+      {
+       "q": "Nội dung nào thuộc nhận định tại chỗ?",
+       "options": [
+        "Nghề nghiệp người nhà",
+        "Kích thước, nền vết thương và dịch tiết",
+        "Số người trong phòng",
+        "Lịch trực của khoa"
+       ],
+       "answer": 1,
+       "explain": "Đây là các thành phần đánh giá vết thương tại chỗ."
+      },
+      {
+       "q": "Công cụ nào được slide liệt kê để đánh giá nguy cơ loét tỳ đè ở người lớn?",
+       "options": [
+        "Thang điểm đau VAS",
+        "Thang điểm Glasgow",
+        "Thang điểm Apgar",
+        "Thang điểm Braden"
+       ],
+       "answer": 3,
+       "explain": "Braden được nêu trong nhóm công cụ nhận định vết thương."
+      },
+      {
+       "q": "Một mục đích của thay băng là gì?",
+       "options": [
+        "Che giấu dịch tiết",
+        "Làm tăng đau",
+        "Đánh giá tình trạng vết thương",
+        "Không cần quan sát vết thương"
+       ],
+       "answer": 2,
+       "explain": "Slide nêu mục đích nhận định, làm sạch và phòng ngừa nhiễm khuẩn."
+      },
+      {
+       "q": "Theo nguyên tắc thay băng, thứ tự xử lý vết thương là gì?",
+       "options": [
+        "Vết thương sạch trước, bẩn sau",
+        "Vết thương bẩn trước, sạch sau",
+        "Không cần phân biệt",
+        "Thay ngẫu nhiên"
+       ],
+       "answer": 0,
+       "explain": "Nguyên tắc này được nêu trực tiếp trong slide."
+      },
+      {
+       "q": "Khi nhận định dịch tiết, nội dung nào cần quan sát?",
+       "options": [
+        "Chỉ nhiệt độ phòng",
+        "Số lượng, màu sắc và tính chất",
+        "Chỉ cân nặng",
+        "Chỉ nhịp tim"
+       ],
+       "answer": 1,
+       "explain": "Slide nhận định tại chỗ nhấn mạnh dịch tiết."
+      },
+      {
+       "q": "Yếu tố nào có thể ảnh hưởng đến liền thương theo slide?",
+       "options": [
+        "Thời gian giao ban",
+        "Màu ga giường",
+        "Số lượng cửa sổ",
+        "Dinh dưỡng và tuần hoàn/oxy hóa"
+       ],
+       "answer": 3,
+       "explain": "Dinh dưỡng, tuần hoàn và oxy hóa được liệt kê là yếu tố ảnh hưởng."
+      },
+      {
+       "q": "Sau can thiệp chăm sóc vết thương, cần làm gì?",
+       "options": [
+        "Chỉ thay băng theo lịch cố định bất kể tình trạng",
+        "Không cần theo dõi",
+        "Đánh giá tiến triển và hiệu quả can thiệp",
+        "Bỏ qua yếu tố nguy cơ"
+       ],
+       "answer": 2,
+       "explain": "Slide kết thúc bằng đánh giá tiến triển và hiệu quả chăm sóc."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "catheter-tm-ngoai-vi",
+   "courseId": "bai-giang",
+   "position": 3,
+   "image": "img/catheter-tm-ngoai-vi.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Tiêm truyền tĩnh mạch an toàn – Catheter TM ngoại vi",
+     "speaker": "ThS. Trần Thị Thúy Hường",
+     "summary": "Biến chứng đường truyền, lựa chọn vị trí, kỹ thuật đặt, chăm sóc và theo dõi catheter.",
+     "sections": [
+      {
+       "heading": "Nguy cơ và biến chứng",
+       "points": [
+        "Đặt catheter phá vỡ hàng rào bảo vệ tự nhiên của mạch máu, tạo điều kiện cho vi khuẩn xâm nhập.",
+        "Các biến chứng trong slide gồm tắc catheter và viêm tĩnh mạch; cần quan sát dấu hiệu tại vị trí đặt.",
+        "Viêm tĩnh mạch có thể liên quan yếu tố hóa học, cơ học hoặc vi khuẩn."
+       ]
+      },
+      {
+       "heading": "Lựa chọn và đặt catheter",
+       "points": [
+        "Ưu tiên lựa chọn vị trí phù hợp, đánh giá tình trạng tĩnh mạch và yếu tố nguy cơ của người bệnh.",
+        "Slide nêu lựa chọn catheter nhỏ nhất phù hợp với lòng mạch và liệu pháp điều trị dự kiến.",
+        "Các bước được trình bày gồm chuẩn bị dụng cụ, vệ sinh tay, sát khuẩn da và để khô, đặt catheter, kết nối, thông tráng, cố định và ghi ngày giờ."
+       ],
+       "figure": {
+        "src": "img/fig/cvc-dat.svg",
+        "caption": "Các bước đặt catheter tĩnh mạch ngoại vi"
+       }
+      },
+      {
+       "heading": "Chăm sóc và thông tráng",
+       "points": [
+        "Sát khuẩn cổng tiêm trước mỗi lần tiếp cận theo hướng dẫn được phê duyệt.",
+        "Slide trình bày thông tráng bằng NaCl 0,9% và kỹ thuật ngắt quãng push-pause-push.",
+        "Không sử dụng nội dung về thể tích/tần suất trong slide thay cho quy trình bệnh viện hiện hành nếu có khác biệt."
+       ],
+       "figure": {
+        "src": "img/fig/cvc-push.svg",
+        "caption": "Thông tráng ngắt quãng push-pause-push"
+       }
+      },
+      {
+       "heading": "Theo dõi và rút catheter",
+       "points": [
+        "Theo dõi vị trí đặt bằng nhìn, sờ và so sánh; tần suất theo nhóm người bệnh và nguy cơ.",
+        "Đánh giá dấu hiệu đau, đỏ, nóng, sưng, rò rỉ, chảy chậm hoặc tắc.",
+        "Rút catheter khi không còn chỉ định hoặc có biến chứng theo đánh giá và quy trình chuyên môn."
+       ],
+       "figure": {
+        "src": "img/fig/cvc-theo-doi.svg",
+        "caption": "Theo dõi vị trí đặt: nhìn – sờ – so sánh"
+       }
+      }
+     ],
+     "activities": [
+      {
+       "type": "order",
+       "title": "Sắp xếp các bước đặt catheter",
+       "items": [
+        "Chuẩn bị dụng cụ",
+        "Vệ sinh tay",
+        "Sát khuẩn da và để khô",
+        "Đặt catheter",
+        "Kết nối",
+        "Thông tráng",
+        "Cố định",
+        "Ghi ngày giờ đặt"
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép tình huống với cách xử trí",
+       "pairs": [
+        {
+         "a": "Trước mỗi lần tiếp cận cổng tiêm",
+         "b": "Sát khuẩn cổng tiêm"
+        },
+        {
+         "a": "Băng cố định ướt, bẩn hoặc không kín",
+         "b": "Thay băng theo quy trình vô khuẩn"
+        },
+        {
+         "a": "Không còn chỉ định hoặc có biến chứng",
+         "b": "Đánh giá và rút catheter"
+        },
+        {
+         "a": "Thông tráng catheter",
+         "b": "NaCl 0,9%, kỹ thuật push-pause-push"
+        }
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Catheter TM ngoại vi",
+       "cards": [
+        {
+         "front": "Chọn cỡ catheter thế nào?",
+         "back": "Nhỏ nhất phù hợp với lòng mạch và liệu pháp dự kiến."
+        },
+        {
+         "front": "Dấu hiệu cần đánh giá",
+         "back": "Đau, đỏ, nóng, sưng, rò rỉ, chảy chậm hoặc tắc."
+        },
+        {
+         "front": "Theo dõi vị trí đặt bằng",
+         "back": "Nhìn – sờ – so sánh."
+        },
+        {
+         "front": "Sau sát khuẩn da",
+         "back": "Để da khô hoàn toàn trước khi đặt."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "sj2wJWg5NsU",
+       "title": "Kỹ thuật đặt kim luồn tĩnh mạch ngoại vi",
+       "channel": "VT healthcare",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "2KVS1aKxpIY",
+       "title": "Đặt kim luồn tĩnh mạch – lỗi thường gặp và cách khắc phục",
+       "channel": "Điều Dưỡng FYR",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "cvSiqwigg6o",
+       "title": "Bơm thuốc qua cổng kim luồn tĩnh mạch",
+       "channel": "Điều Dưỡng FYR",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "vE99rZ7JT3Q",
+       "title": "IV cannulation – OSCE guide",
+       "channel": "Geeky Medics",
+       "lang": "en"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Đặt catheter tĩnh mạch ngoại vi làm thay đổi điều gì?",
+       "options": [
+        "Tăng sức bền thành mạch",
+        "Phá vỡ hàng rào bảo vệ mạch máu",
+        "Không ảnh hưởng mô",
+        "Làm giảm nguy cơ nhiễm khuẩn về 0"
+       ],
+       "answer": 1,
+       "explain": "Slide giải thích việc đặt catheter tạo điều kiện cho vi khuẩn xâm nhập."
+      },
+      {
+       "q": "Dấu hiệu nào phù hợp với viêm tĩnh mạch?",
+       "options": [
+        "Đau bụng",
+        "Da lạnh toàn thân đơn độc",
+        "Ho khan",
+        "Đau, đỏ, nóng và sưng tại vị trí"
+       ],
+       "answer": 3,
+       "explain": "Các dấu hiệu được liệt kê ở slide viêm tĩnh mạch."
+      },
+      {
+       "q": "Ba nhóm nguyên nhân viêm tĩnh mạch trong slide là gì?",
+       "options": [
+        "Hóa học, cơ học, vi khuẩn",
+        "Di truyền, nội tiết, dinh dưỡng",
+        "Tim, gan, thận",
+        "Ánh sáng, nhiệt độ, tiếng ồn"
+       ],
+       "answer": 0,
+       "explain": "Slide phân nhóm nguyên nhân theo hóa học, cơ học và vi khuẩn."
+      },
+      {
+       "q": "Nguyên tắc lựa chọn catheter được nêu là gì?",
+       "options": [
+        "Chọn theo màu sắc",
+        "Luôn chọn cỡ lớn nhất",
+        "Chọn catheter nhỏ nhất phù hợp với tĩnh mạch và liệu pháp",
+        "Không cần đánh giá tĩnh mạch"
+       ],
+       "answer": 2,
+       "explain": "Slide nhấn mạnh lựa chọn thiết bị thích hợp cho liệu pháp dự định."
+      },
+      {
+       "q": "Trước khi đặt catheter, sau sát khuẩn da cần làm gì?",
+       "options": [
+        "Chạm lại vị trí đặt",
+        "Thổi bằng miệng",
+        "Để da khô hoàn toàn",
+        "Lau bằng khăn không vô khuẩn"
+       ],
+       "answer": 2,
+       "explain": "Slide chuẩn bị da nhấn mạnh để khô trước khi đặt."
+      },
+      {
+       "q": "Sau khi đặt catheter, nội dung nào cần được ghi nhận?",
+       "options": [
+        "Không cần ghi hồ sơ",
+        "Chỉ tên người nhà",
+        "Chỉ số giường",
+        "Ngày giờ đặt và cố định phù hợp"
+       ],
+       "answer": 3,
+       "explain": "Slide thực hiện kỹ thuật nêu cố định và ghi ngày giờ đặt."
+      },
+      {
+       "q": "Kỹ thuật push-pause-push được nhắc đến trong nội dung nào?",
+       "options": [
+        "Đo huyết áp",
+        "Thông tráng catheter",
+        "Thay băng vết thương",
+        "Đánh giá tri giác"
+       ],
+       "answer": 1,
+       "explain": "Đây là kỹ thuật thông tráng ngắt quãng trong slide."
+      },
+      {
+       "q": "Theo dõi đường truyền trong slide sử dụng các thao tác nào?",
+       "options": [
+        "Nhìn, sờ, so sánh",
+        "Nghe, gõ, đo",
+        "Chỉ nhìn đồng hồ",
+        "Chỉ hỏi người bệnh"
+       ],
+       "answer": 0,
+       "explain": "Slide theo dõi và đánh giá đường truyền nêu nhìn, sờ, so sánh."
+      },
+      {
+       "q": "Khi băng cố định bị ướt hoặc bẩn, cần làm gì?",
+       "options": [
+        "Che thêm băng ngoài mà không đánh giá",
+        "Giữ nguyên đến lịch định kỳ",
+        "Thay băng theo quy trình vô khuẩn",
+        "Tự ý tháo catheter"
+       ],
+       "answer": 2,
+       "explain": "Slide nêu thay băng ngay khi ẩm ướt, không kín hoặc bẩn."
+      },
+      {
+       "q": "Khi catheter không còn cần sử dụng, hướng xử trí phù hợp là gì?",
+       "options": [
+        "Bỏ qua theo dõi",
+        "Giữ vô thời hạn",
+        "Tự ý cắt catheter",
+        "Đánh giá và rút catheter theo quy trình"
+       ],
+       "answer": 3,
+       "explain": "Slide rút catheter nêu rút khi không cần sử dụng hoặc có biến chứng."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "phan-ve",
+   "courseId": "bai-giang",
+   "position": 4,
+   "image": "img/phan-ve.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Hướng dẫn chẩn đoán và xử trí phản vệ",
+     "speaker": "ThS.BS Đinh Trọng Hiếu",
+     "summary": "Nhận biết phản vệ, biểu hiện lâm sàng, xử trí ban đầu, adrenaline và theo dõi.",
+     "sections": [
+      {
+       "heading": "Khái niệm và nhận diện",
+       "points": [
+        "Bài giảng dựa trên Thông tư 51/2017/TT-BYT và có đề cập tài liệu hướng dẫn UK năm 2021.",
+        "Phản vệ có thể biểu hiện ở da/niêm mạc, hô hấp, tim mạch và tiêu hóa; không nên chỉ chờ xuất hiện sốc mới nhận diện.",
+        "Mục tiêu được nhấn mạnh: phát hiện sớm và xử trí kịp thời để ngăn tiến triển nặng."
+       ]
+      },
+      {
+       "heading": "Biểu hiện và diễn biến",
+       "points": [
+        "Triệu chứng có thể xuất hiện sau tiếp xúc dị nguyên từ vài phút đến vài giờ.",
+        "Bài giảng nêu các biểu hiện: mề đay, ngứa, phù nề; khó thở, co thắt phế quản; tụt huyết áp; đau bụng, nôn hoặc tiêu chảy.",
+        "Có thể có phản vệ hai pha, kéo dài hoặc xuất hiện muộn; cần theo dõi theo chỉ định."
+       ],
+       "figure": {
+        "src": "img/fig/pv-co-quan.svg",
+        "caption": "Biểu hiện phản vệ theo hệ cơ quan"
+       }
+      },
+      {
+       "heading": "Xử trí và vai trò adrenaline",
+       "points": [
+        "Bài giảng nhấn mạnh adrenaline là thuốc thiết yếu, quan trọng hàng đầu trong cấp cứu phản vệ.",
+        "Đường tiêm bắp mặt trước-bên giữa đùi được trình bày là đường dùng ưu tiên trong xử trí ban đầu.",
+        "Liều, đường dùng, nhắc lại và truyền thuốc phải tuân thủ đúng Thông tư 51, phác đồ hiện hành và phân công chuyên môn; không dùng bản tóm tắt này để tự tính liều."
+       ],
+       "figure": {
+        "src": "img/fig/pv-tiem-bap.svg",
+        "caption": "Vị trí tiêm bắp adrenaline: mặt trước-bên giữa đùi"
+       }
+      },
+      {
+       "heading": "Theo dõi và chuẩn bị cấp cứu",
+       "points": [
+        "Theo dõi diễn biến hô hấp, tuần hoàn, ý thức và đáp ứng điều trị.",
+        "Cơ sở khám chữa bệnh cần sẵn sàng hộp thuốc và trang thiết bị cấp cứu phản vệ.",
+        "Bài giảng nhấn mạnh phối hợp nhóm, nhân lực được đào tạo và cấp cứu tại chỗ."
+       ]
+      }
+     ],
+     "activities": [
+      {
+       "type": "sort",
+       "title": "Xếp biểu hiện phản vệ theo hệ cơ quan",
+       "groups": [
+        {
+         "name": "Da / niêm mạc",
+         "items": [
+          "Mề đay",
+          "Ngứa",
+          "Phù nề"
+         ]
+        },
+        {
+         "name": "Hô hấp",
+         "items": [
+          "Khó thở",
+          "Co thắt phế quản"
+         ]
+        },
+        {
+         "name": "Tim mạch",
+         "items": [
+          "Tụt huyết áp"
+         ]
+        },
+        {
+         "name": "Tiêu hóa",
+         "items": [
+          "Đau bụng",
+          "Nôn",
+          "Tiêu chảy"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép ý chính về xử trí phản vệ",
+       "pairs": [
+        {
+         "a": "Thuốc thiết yếu hàng đầu",
+         "b": "Adrenaline"
+        },
+        {
+         "a": "Đường dùng ưu tiên ban đầu",
+         "b": "Tiêm bắp mặt trước-bên giữa đùi"
+        },
+        {
+         "a": "Kháng histamin",
+         "b": "Không thay thế adrenaline"
+        },
+        {
+         "a": "Văn bản hướng dẫn",
+         "b": "Thông tư 51/2017/TT-BYT"
+        }
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Phản vệ",
+       "cards": [
+        {
+         "front": "Thời gian khởi phát",
+         "back": "Vài phút đến vài giờ sau tiếp xúc dị nguyên."
+        },
+        {
+         "front": "Có nên chờ sốc mới xử trí?",
+         "back": "Không – phát hiện sớm, xử trí kịp thời để ngăn tiến triển nặng."
+        },
+        {
+         "front": "Diễn biến cần theo dõi",
+         "back": "Phản vệ hai pha, kéo dài hoặc xuất hiện muộn."
+        },
+        {
+         "front": "Cơ sở cần chuẩn bị",
+         "back": "Hộp thuốc và trang thiết bị cấp cứu phản vệ sẵn sàng."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "MFbh3X2_PYQ",
+       "title": "Cập nhật chẩn đoán và xử trí phản vệ ban đầu",
+       "channel": "BV Đa khoa Quốc tế Hải Phòng",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "BHxpXq5X4rU",
+       "title": "Kinh nghiệm xử trí cấp cứu các trường hợp phản vệ khó",
+       "channel": "Hội Hô hấp Việt Nam",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "5anXOycHm24",
+       "title": "Anaphylaxis Explained",
+       "channel": "Make a Medic",
+       "lang": "en"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Bài giảng phản vệ viện dẫn văn bản Bộ Y tế nào?",
+       "options": [
+        "Không viện dẫn văn bản",
+        "Thông tư 10/2020/TT-BYT",
+        "Thông tư 22/2011/TT-BYT",
+        "Thông tư 51/2017/TT-BYT"
+       ],
+       "answer": 3,
+       "explain": "Slide giới thiệu nêu Thông tư 51/2017/TT-BYT."
+      },
+      {
+       "q": "Phản vệ có thể ảnh hưởng những hệ cơ quan nào?",
+       "options": [
+        "Chỉ hệ tiêu hóa",
+        "Da/niêm mạc, hô hấp, tim mạch, tiêu hóa",
+        "Chỉ da",
+        "Chỉ cơ xương"
+       ],
+       "answer": 1,
+       "explain": "Các hệ cơ quan này được liệt kê ở phần biểu hiện lâm sàng."
+      },
+      {
+       "q": "Triệu chứng phản vệ có thể xuất hiện khi nào sau tiếp xúc dị nguyên?",
+       "options": [
+        "Chỉ sau một năm",
+        "Chỉ sau vài tuần",
+        "Vài phút đến vài giờ",
+        "Không có thời điểm"
+       ],
+       "answer": 2,
+       "explain": "Thời gian này được nêu ở slide biểu hiện lâm sàng."
+      },
+      {
+       "q": "Biểu hiện nào thuộc hệ hô hấp trong phản vệ?",
+       "options": [
+        "Khó thở hoặc co thắt phế quản",
+        "Đau khớp gối",
+        "Táo bón đơn thuần",
+        "Rụng tóc"
+       ],
+       "answer": 0,
+       "explain": "Bài giảng liệt kê khó thở, co thắt phế quản và tiếng rít."
+      },
+      {
+       "q": "Mục tiêu trọng tâm được nhấn mạnh trong bài giảng là gì?",
+       "options": [
+        "Chờ xuất hiện sốc mới xử trí",
+        "Phát hiện sớm và xử trí kịp thời",
+        "Chỉ điều trị ban ngoài da",
+        "Trì hoãn gọi hỗ trợ"
+       ],
+       "answer": 1,
+       "explain": "Slide nhấn mạnh phát hiện sớm để ngăn tiến triển suy hô hấp/tuần hoàn."
+      },
+      {
+       "q": "Thuốc nào được bài giảng nhấn mạnh là thiết yếu hàng đầu trong cấp cứu phản vệ?",
+       "options": [
+        "Paracetamol",
+        "Vitamin C",
+        "Adrenaline",
+        "Men tiêu hóa"
+       ],
+       "answer": 2,
+       "explain": "Slide chuẩn bị cấp cứu và cập nhật adrenaline nhấn mạnh vai trò này."
+      },
+      {
+       "q": "Đường tiêm nào được bài giảng trình bày là ưu tiên trong xử trí ban đầu?",
+       "options": [
+        "Bôi ngoài da",
+        "Tiêm trong da ở cẳng tay",
+        "Uống thuốc",
+        "Tiêm bắp mặt trước-bên giữa đùi"
+       ],
+       "answer": 3,
+       "explain": "Slide adrenaline dùng theo đường tiêm bắp nêu vị trí này."
+      },
+      {
+       "q": "Thuốc kháng histamin có thay thế được adrenaline trong phản vệ nặng không?",
+       "options": [
+        "Không",
+        "Có, trong mọi trường hợp",
+        "Chỉ cần kháng histamin khi khó thở",
+        "Luôn dùng thay adrenaline"
+       ],
+       "answer": 0,
+       "explain": "Slide nêu kháng histamin không thay thế adrenaline."
+      },
+      {
+       "q": "Sau xử trí phản vệ, nội dung nào cần tiếp tục?",
+       "options": [
+        "Ngừng theo dõi dấu hiệu sinh tồn",
+        "Cho về ngay khi hết ngứa",
+        "Theo dõi người bệnh theo diễn biến và chỉ định",
+        "Không cần ghi nhận"
+       ],
+       "answer": 2,
+       "explain": "Bài giảng có phần theo dõi bệnh nhân và phản vệ hai pha."
+      },
+      {
+       "q": "Cơ sở khám chữa bệnh cần chuẩn bị điều gì?",
+       "options": [
+        "Chỉ bảng thông báo",
+        "Hộp thuốc và trang thiết bị cấp cứu phản vệ sẵn sàng",
+        "Chỉ thuốc giảm đau",
+        "Không cần chuẩn bị"
+       ],
+       "answer": 1,
+       "explain": "Slide chuẩn bị cấp cứu phản vệ nhấn mạnh hộp thuốc, thiết bị và nhân lực."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cn-hoi-suc-cap-cuu",
+   "courseId": "cap-nhat",
+   "position": 0,
+   "image": "img/cn-hoi-suc-cap-cuu.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Hồi sức cấp cứu",
+     "summary": "Ngừng tuần hoàn, suy hô hấp cấp, phản vệ và chăm sóc sau cấp cứu.",
+     "objectives": [
+      "Nhận biết sớm người bệnh nguy kịch theo ABCDE và kích hoạt hỗ trợ đúng lúc",
+      "Thực hiện hồi sinh tim phổi chất lượng cao và phối hợp nhóm",
+      "Nhận định, theo dõi và chăm sóc người bệnh suy hô hấp cấp",
+      "Nhận diện, phân độ và xử trí ban đầu phản vệ theo Thông tư 51/2017/TT-BYT",
+      "Chăm sóc sau hồi sức, ghi chép và bàn giao an toàn (SBAR)"
+     ],
+     "sections": [
+      {
+       "heading": "Nhận biết sớm người bệnh nguy kịch",
+       "points": [
+        "Tiếp cận theo trình tự ABCDE: Đường thở (A) – Hô hấp (B) – Tuần hoàn (C) – Thần kinh/ý thức (D) – Bộc lộ, toàn thân (E); xử trí ngay vấn đề đe dọa tính mạng ở từng bước trước khi chuyển bước sau.",
+        "Dấu hiệu cảnh báo: thay đổi ý thức, thở nhanh hoặc chậm bất thường, SpO₂ giảm, mạch nhanh/chậm, huyết áp tụt, da lạnh ẩm, nổi vân tím, tiểu ít.",
+        "Xu hướng xấu đi quan trọng hơn một chỉ số đơn lẻ: so sánh với lần đo trước, báo bác sĩ ngay khi có thay đổi, không chờ đủ dữ kiện.",
+        "Gọi hỗ trợ theo quy trình báo động nội viện của bệnh viện; ghi nhận thời điểm phát hiện và thời điểm báo cáo.",
+        "Văn bản mới tham khảo: Quyết định 79/QĐ-BYT (2026) về chỉ định nhập viện người bệnh tình trạng cấp cứu."
+       ],
+       "figure": {
+        "src": "img/fig/cn-abcde.svg",
+        "caption": "Tiếp cận ABCDE – xử trí ngay vấn đề đe dọa tính mạng ở từng bước"
+       }
+      },
+      {
+       "heading": "Ngừng tuần hoàn và hồi sinh tim phổi (CPR)",
+       "points": [
+        "Nhận biết: người bệnh không đáp ứng, không thở hoặc chỉ thở ngáp; nhân viên y tế kiểm tra mạch không quá 10 giây.",
+        "Gọi hỗ trợ, lấy máy sốc điện (AED/máy phá rung) và bắt đầu ép tim ngay.",
+        "Ép tim chất lượng cao: tần số 100–120 lần/phút; người lớn sâu ít nhất 5 cm (không quá 6 cm); để lồng ngực nở lại hoàn toàn; hạn chế gián đoạn (dưới 10 giây).",
+        "Người lớn chưa có đường thở nâng cao: tỷ lệ 30 ép tim : 2 lần thổi. Đổi người ép tim khoảng mỗi 2 phút để tránh mệt.",
+        "Sốc điện sớm nếu nhịp sốc được (rung thất/nhịp nhanh thất vô mạch); tiếp tục ép tim ngay sau sốc.",
+        "Trẻ em (AHA/AAP 2025): không còn khuyến nghị ép tim 2 ngón tay ở nhũ nhi; dùng kỹ thuật hai ngón cái ôm ngực hoặc gót một bàn tay."
+       ]
+      },
+      {
+       "heading": "Suy hô hấp cấp",
+       "points": [
+        "Dấu hiệu: khó thở, thở nhanh, co kéo cơ hô hấp phụ, tím, vã mồ hôi, SpO₂ giảm, kích thích hoặc lơ mơ.",
+        "Đặt tư thế nửa ngồi (Fowler) nếu không có chống chỉ định; thông thoáng đường thở, hút đờm khi cần.",
+        "Thở oxy theo y lệnh và mục tiêu SpO₂ do bác sĩ chỉ định; người có nguy cơ tăng CO₂ (ví dụ COPD) thường có mục tiêu SpO₂ thấp hơn.",
+        "Theo dõi liên tục: nhịp thở, SpO₂, mạch, huyết áp, ý thức; lấy khí máu động mạch theo chỉ định.",
+        "Chuẩn bị sẵn dụng cụ hỗ trợ hô hấp (bóp bóng, đặt nội khí quản, thở máy) theo quy trình khoa."
+       ]
+      },
+      {
+       "heading": "Phản vệ – Thông tư 51/2017/TT-BYT",
+       "points": [
+        "Phản vệ có 4 mức độ: nhẹ (độ I – chỉ biểu hiện ở da, niêm mạc như mày đay, ngứa, phù mạch), nặng (độ II), nguy kịch (độ III) và ngừng tuần hoàn (độ IV).",
+        "Adrenalin là thuốc thiết yếu, quan trọng nhất: tiêm bắp ngay khi chẩn đoán phản vệ từ độ II trở lên, vị trí mặt trước bên đùi.",
+        "Liều tiêm bắp adrenalin 1 mg/ml: 0,01 mg/kg; người lớn ½–1 ống. Nhắc lại sau mỗi 3–5 phút nếu huyết áp, mạch chưa ổn định (theo phác đồ Phụ lục của Thông tư).",
+        "Đặt người bệnh nằm, đầu thấp, nâng cao chân; phụ nữ có thai nằm nghiêng trái; thở oxy; gọi hỗ trợ; ngừng ngay thuốc/dị nguyên nghi ngờ.",
+        "Cơ sở và nơi có tiêm thuốc phải có hộp chống phản vệ và trang thiết bị theo Thông tư; theo dõi sát giai đoạn cấp và tiếp tục theo dõi ít nhất 24 giờ sau khi huyết áp ổn định vì có thể có phản vệ hai pha."
+       ]
+      },
+      {
+       "heading": "Chăm sóc sau hồi sức và bàn giao",
+       "points": [
+        "Theo dõi sát dấu hiệu sinh tồn, ý thức, SpO₂, nước tiểu, đường huyết theo y lệnh; phát hiện sớm tái ngừng tuần hoàn.",
+        "Ghi chép đầy đủ, theo thời gian thực: thời điểm ngừng tim, ép tim, sốc điện, thuốc đã dùng, đáp ứng.",
+        "Bàn giao theo cấu trúc SBAR: Tình huống – Bối cảnh – Đánh giá – Đề nghị.",
+        "Thông tin và hỗ trợ gia đình; tổ chức rút kinh nghiệm (debrief) sau ca cấp cứu."
+       ]
+      }
+     ],
+     "selfCheck": [
+      {
+       "q": "Tần số và độ sâu ép tim ở người lớn là bao nhiêu?",
+       "a": "100–120 lần/phút; sâu ít nhất 5 cm, không quá 6 cm; để ngực nở lại hoàn toàn sau mỗi lần ép."
+      },
+      {
+       "q": "Khi nào tiêm adrenalin trong phản vệ?",
+       "a": "Ngay khi chẩn đoán phản vệ từ mức nặng (độ II) trở lên – tiêm bắp mặt trước bên đùi, nhắc lại sau 3–5 phút nếu chưa ổn định."
+      },
+      {
+       "q": "SBAR gồm những phần nào?",
+       "a": "S – Tình huống (Situation), B – Bối cảnh (Background), A – Đánh giá (Assessment), R – Đề nghị (Recommendation)."
+      }
+     ],
+     "cases": [
+      {
+       "q": "Người bệnh nam 45 tuổi đang truyền kháng sinh thì ngứa, nổi mày đay toàn thân, khó thở, khò khè, HA 85/50 mmHg. Việc làm đầu tiên phù hợp nhất của điều dưỡng là gì?",
+       "options": [
+        "Ngừng truyền thuốc, gọi hỗ trợ và tiêm bắp adrenalin theo phác đồ phản vệ",
+        "Tiêm kháng histamin rồi theo dõi thêm 30 phút",
+        "Chỉ giảm tốc độ truyền và báo cáo cuối ca",
+        "Cho người bệnh ngồi dậy uống nước"
+       ],
+       "answer": 0,
+       "explain": "Có biểu hiện hô hấp và tụt huyết áp → phản vệ nặng. Theo Thông tư 51/2017/TT-BYT: ngừng dị nguyên, gọi hỗ trợ, tiêm bắp adrenalin ngay; kháng histamin không thay thế adrenalin."
+      }
+     ],
+     "activities": [
+      {
+       "type": "order",
+       "title": "Sắp xếp trình tự tiếp cận ABCDE",
+       "items": [
+        "A – Đường thở",
+        "B – Hô hấp",
+        "C – Tuần hoàn",
+        "D – Thần kinh / ý thức",
+        "E – Bộc lộ, toàn thân"
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép chữ cái SBAR khi bàn giao",
+       "pairs": [
+        {
+         "a": "S",
+         "b": "Tình huống"
+        },
+        {
+         "a": "B",
+         "b": "Bối cảnh"
+        },
+        {
+         "a": "A",
+         "b": "Đánh giá"
+        },
+        {
+         "a": "R",
+         "b": "Đề nghị"
+        }
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép mức độ phản vệ (Thông tư 51) với tên gọi",
+       "pairs": [
+        {
+         "a": "Độ I",
+         "b": "Nhẹ – chỉ biểu hiện ở da, niêm mạc"
+        },
+        {
+         "a": "Độ II",
+         "b": "Nặng"
+        },
+        {
+         "a": "Độ III",
+         "b": "Nguy kịch"
+        },
+        {
+         "a": "Độ IV",
+         "b": "Ngừng tuần hoàn"
+        }
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Hồi sức cấp cứu",
+       "cards": [
+        {
+         "front": "Tần số ép tim",
+         "back": "100–120 lần/phút."
+        },
+        {
+         "front": "Tỷ lệ ép tim : thổi (người lớn, chưa có đường thở nâng cao)",
+         "back": "30 : 2."
+        },
+        {
+         "front": "Đổi người ép tim",
+         "back": "Khoảng mỗi 2 phút để tránh mệt."
+        },
+        {
+         "front": "Vị trí tiêm bắp adrenalin",
+         "back": "Mặt trước bên đùi."
+        },
+        {
+         "front": "Xu hướng hay một chỉ số?",
+         "back": "Xu hướng xấu đi quan trọng hơn một chỉ số đơn lẻ – báo ngay."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "9gIdO0Fprbc",
+       "title": "Chẩn đoán và xử trí cấp cứu phản vệ",
+       "channel": "Bạch Mai Y học trực tuyến – BV Bạch Mai",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "VcINdVmsPHY",
+       "title": "Hướng dẫn hồi sức tim phổi cơ bản khi gặp sự cố (VTV9)",
+       "channel": "Bệnh viện Nam Sài Gòn",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "3PEAAQ-6jdI",
+       "title": "Hướng dẫn sơ cấp cứu ngưng tim ngưng phổi (CPR)",
+       "channel": "Tập đoàn Y khoa Hoàn Mỹ",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "A5PnI4I-vd8",
+       "title": "Hands-Only CPR – bản luyện tập",
+       "channel": "American Heart Association",
+       "note": "Tiếng Anh – bật phụ đề tự động tiếng Việt",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "28wlh_fR8m0",
+       "title": "Cách dùng bút tiêm adrenalin tự động khi phản vệ",
+       "channel": "Skylark First Aid",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "IOvIIoisnEY",
+       "title": "Cải thiện giao tiếp và bàn giao bằng SBAR",
+       "channel": "The Network",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      }
+     ],
+     "references": [
+      {
+       "code": "Thông tư 51/2017/TT-BYT",
+       "title": "Hướng dẫn phòng, chẩn đoán và xử trí phản vệ",
+       "date": "Hiệu lực 15/02/2018",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-51-2017-TT-BYT-huong-dan-phong-chan-doan-va-xu-tri-phan-ve-320095.aspx"
+      },
+      {
+       "code": "Quyết định 79/QĐ-BYT",
+       "title": "Tài liệu hướng dẫn chỉ định nhập viện người bệnh tình trạng cấp cứu",
+       "date": "Năm 2026 – văn bản mới",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-79-QD-BYT-2026-Tai-lieu-Huong-dan-chi-dinh-nhap-vien-nguoi-benh-tinh-trang-cap-cuu-689138.aspx"
+      },
+      {
+       "code": "Quyết định 1493/QĐ-BYT",
+       "title": "Hướng dẫn chẩn đoán và xử trí hồi sức tích cực",
+       "date": "Năm 2015",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-1493-QD-BYT-2015-Huong-dan-chan-doan-va-xu-tri-hoi-suc-tich-cuc-276663.aspx"
+      },
+      {
+       "code": "Luật 15/2023/QH15",
+       "title": "Luật Khám bệnh, chữa bệnh 2023",
+       "date": "Hiệu lực 01/01/2024",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Luat-15-2023-QH15-kham-benh-chua-benh-372143.aspx"
+      },
+      {
+       "title": "PubMed – nghiên cứu mới",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cardiac%20arrest%20OR%20CPR%20OR%20anaphylaxis%20OR%20acute%20respiratory%20failure"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Trình tự tiếp cận người bệnh nguy kịch được khuyến cáo là gì?",
+       "options": [
+        "ABCDE: đường thở – hô hấp – tuần hoàn – thần kinh – toàn thân",
+        "Đo nhiệt độ trước, sau đó hỏi tiền sử",
+        "Làm xét nghiệm trước khi đánh giá",
+        "Chỉ đánh giá ý thức"
+       ],
+       "answer": 0,
+       "explain": "ABCDE giúp xử trí vấn đề đe dọa tính mạng theo thứ tự ưu tiên."
+      },
+      {
+       "q": "Tần số ép tim trong hồi sinh tim phổi là bao nhiêu?",
+       "options": [
+        "60–80 lần/phút",
+        "80–100 lần/phút",
+        "100–120 lần/phút",
+        "Trên 140 lần/phút"
+       ],
+       "answer": 2,
+       "explain": "Ép tim chất lượng cao: 100–120 lần/phút."
+      },
+      {
+       "q": "Độ sâu ép tim ở người lớn là bao nhiêu?",
+       "options": [
+        "Khoảng 2–3 cm",
+        "Ít nhất 5 cm, không quá 6 cm",
+        "Càng sâu càng tốt, trên 8 cm",
+        "Không quan trọng độ sâu"
+       ],
+       "answer": 1,
+       "explain": "Người lớn: ít nhất 5 cm, không quá 6 cm, để ngực nở lại hoàn toàn."
+      },
+      {
+       "q": "Tỷ lệ ép tim : thổi ngạt ở người lớn khi chưa có đường thở nâng cao là?",
+       "options": [
+        "15:2",
+        "30:2",
+        "5:1",
+        "Chỉ thổi ngạt, không ép tim"
+       ],
+       "answer": 1,
+       "explain": "Người lớn: 30 lần ép tim : 2 lần thổi."
+      },
+      {
+       "q": "Theo AHA/AAP 2025, kỹ thuật ép tim nào KHÔNG còn được khuyến nghị ở nhũ nhi?",
+       "options": [
+        "Hai ngón cái ôm lồng ngực",
+        "Gót một bàn tay",
+        "Kỹ thuật 2 ngón tay",
+        "Tất cả vẫn được khuyến nghị như cũ"
+       ],
+       "answer": 2,
+       "explain": "Hướng dẫn 2025 bỏ kỹ thuật 2 ngón tay; dùng hai ngón cái ôm ngực hoặc gót một bàn tay."
+      },
+      {
+       "q": "Theo Thông tư 51/2017/TT-BYT, phản vệ được chia thành mấy mức độ?",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "answer": 2,
+       "explain": "4 mức: nhẹ (I), nặng (II), nguy kịch (III), ngừng tuần hoàn (IV)."
+      },
+      {
+       "q": "Thuốc quan trọng nhất, cần dùng ngay trong phản vệ từ độ II trở lên là?",
+       "options": [
+        "Kháng histamin uống",
+        "Adrenalin tiêm bắp",
+        "Corticoid uống",
+        "Paracetamol"
+       ],
+       "answer": 1,
+       "explain": "Adrenalin là thuốc thiết yếu; các thuốc khác chỉ hỗ trợ."
+      },
+      {
+       "q": "Vị trí tiêm bắp adrenalin được khuyến cáo trong xử trí phản vệ là?",
+       "options": [
+        "Mặt trước bên đùi",
+        "Cơ delta vai",
+        "Mông",
+        "Tiêm dưới da bụng"
+       ],
+       "answer": 0,
+       "explain": "Tiêm bắp mặt trước bên đùi giúp thuốc hấp thu nhanh."
+      },
+      {
+       "q": "Người bệnh suy hô hấp có nguy cơ tăng CO₂ (ví dụ COPD) cần lưu ý gì khi thở oxy?",
+       "options": [
+        "Luôn cho oxy lưu lượng tối đa",
+        "Thở oxy theo mục tiêu SpO₂ do bác sĩ chỉ định, thường thấp hơn người khác",
+        "Không bao giờ cho thở oxy",
+        "Chỉ cho thở oxy khi ngủ"
+       ],
+       "answer": 1,
+       "explain": "Mục tiêu SpO₂ cá thể hóa theo y lệnh; người nguy cơ tăng CO₂ thường có mục tiêu thấp hơn."
+      },
+      {
+       "q": "Công cụ bàn giao có cấu trúc được khuyến khích sau cấp cứu là?",
+       "options": [
+        "SBAR",
+        "ABC",
+        "FAST",
+        "BMI"
+       ],
+       "answer": 0,
+       "explain": "SBAR: Tình huống – Bối cảnh – Đánh giá – Đề nghị."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cn-nhi-khoa",
+   "courseId": "cap-nhat",
+   "position": 1,
+   "image": "img/cn-nhi-khoa.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Nhi khoa",
+     "summary": "Đánh giá trẻ bệnh, dấu hiệu nguy hiểm, an toàn thuốc theo cân nặng, giảm đau và chăm sóc lấy gia đình làm trung tâm.",
+     "objectives": [
+      "Đánh giá nhanh trẻ bệnh bằng tam giác đánh giá nhi khoa (PAT) và ABCDE",
+      "Nhận biết dấu hiệu nguy hiểm toàn thân và ngưỡng thở nhanh theo tuổi",
+      "Thực hiện dùng thuốc an toàn theo cân nặng",
+      "Đánh giá và kiểm soát đau ở trẻ bằng thang điểm phù hợp lứa tuổi",
+      "Phòng ngừa nhiễm khuẩn và giáo dục gia đình"
+     ],
+     "sections": [
+      {
+       "heading": "Tiếp cận trẻ bệnh – Tam giác đánh giá nhi khoa (PAT)",
+       "points": [
+        "PAT là đánh giá nhanh \"từ xa\" trong 30–60 giây, chưa cần chạm vào trẻ, gồm 3 cạnh: vẻ ngoài – công thở – tuần hoàn da.",
+        "Vẻ ngoài: trương lực, tương tác, khả năng dỗ dành, ánh nhìn, lời nói/tiếng khóc.",
+        "Công thở: tiếng thở bất thường (khò khè, rít, rên), rút lõm lồng ngực, phập phồng cánh mũi, tư thế bất thường.",
+        "Tuần hoàn da: da tái, nổi vân tím, tím tái.",
+        "Sau PAT, tiếp tục đánh giá ABCDE và đo dấu hiệu sinh tồn; bất thường bất kỳ cạnh nào → báo bác sĩ."
+       ],
+       "figure": {
+        "src": "img/fig/cn-pat.svg",
+        "caption": "Tam giác đánh giá nhi khoa (PAT)"
+       }
+      },
+      {
+       "heading": "Dấu hiệu nguy hiểm và dấu hiệu sinh tồn theo tuổi",
+       "points": [
+        "Dấu hiệu nguy hiểm toàn thân: không uống/bú được, nôn tất cả mọi thứ, co giật, li bì hoặc khó đánh thức → cần xử trí cấp cứu.",
+        "Ngưỡng thở nhanh (Quyết định 101/QĐ-BYT): dưới 2 tháng ≥ 60 lần/phút; 2–12 tháng ≥ 50; 1–5 tuổi ≥ 40; trên 5 tuổi ≥ 30.",
+        "Đếm nhịp thở đủ 1 phút khi trẻ nằm yên, không khóc.",
+        "Cân trẻ mỗi khi nhập viện và ghi bằng kg – là căn cứ tính liều thuốc và dịch."
+       ]
+      },
+      {
+       "heading": "An toàn thuốc theo cân nặng",
+       "points": [
+        "Liều thuốc ở trẻ thường tính theo mg/kg; luôn đối chiếu liều tối đa và không vượt liều người lớn.",
+        "Kiểm tra đơn vị (mg, mcg, ml), nồng độ thuốc và phép tính; thuốc nguy cơ cao cần kiểm tra chéo độc lập bởi người thứ hai.",
+        "Thuốc uống: dùng xi lanh uống chia vạch, không dùng thìa ăn để đo liều.",
+        "Dịch duy trì (tham khảo công thức Holliday–Segar 100–50–20 ml/kg/ngày) chỉ thực hiện theo y lệnh, theo dõi cân, nước tiểu, dấu hiệu quá tải.",
+        "Báo cáo sự cố/sai sót thuốc theo Thông tư 43/2018/TT-BYT để cùng rút kinh nghiệm."
+       ]
+      },
+      {
+       "heading": "Đánh giá và kiểm soát đau",
+       "points": [
+        "Chọn thang điểm theo lứa tuổi: FLACC cho trẻ nhỏ/chưa nói được; thang khuôn mặt (Wong–Baker) cho trẻ khoảng từ 3 tuổi; thang số 0–10 cho trẻ lớn.",
+        "Đánh giá đau trước và sau can thiệp, ghi vào hồ sơ.",
+        "Biện pháp không dùng thuốc: cho bú mẹ, ôm ấp, da kề da, phân tán sự chú ý, có cha mẹ ở bên khi làm thủ thuật.",
+        "Thuốc giảm đau theo y lệnh và theo dõi tác dụng phụ."
+       ]
+      },
+      {
+       "heading": "Phòng ngừa nhiễm khuẩn và chăm sóc lấy gia đình làm trung tâm",
+       "points": [
+        "Vệ sinh tay đúng 5 thời điểm; với trẻ sơ sinh tham khảo Quyết định 5992/QĐ-BYT (2019) về kiểm soát nhiễm khuẩn trong chăm sóc trẻ sơ sinh.",
+        "Hướng dẫn cha mẹ dấu hiệu cần báo ngay: thở nhanh/khó thở, bú kém, li bì, co giật, sốt cao không hạ, tiểu ít.",
+        "Giải thích bằng ngôn ngữ dễ hiểu, kiểm tra lại mức hiểu (teach-back).",
+        "Hỗ trợ dinh dưỡng và theo dõi tăng trưởng; tham khảo Quyết định 4487/QĐ-BYT về suy dinh dưỡng cấp tính."
+       ]
+      }
+     ],
+     "selfCheck": [
+      {
+       "q": "Ba cạnh của tam giác đánh giá nhi khoa (PAT) là gì?",
+       "a": "Vẻ ngoài – Công thở – Tuần hoàn da."
+      },
+      {
+       "q": "Ngưỡng thở nhanh ở trẻ 2–12 tháng tuổi?",
+       "a": "≥ 50 lần/phút (đếm đủ 1 phút khi trẻ nằm yên)."
+      },
+      {
+       "q": "Kể 4 dấu hiệu nguy hiểm toàn thân.",
+       "a": "Không uống/bú được; nôn tất cả; co giật; li bì hoặc khó đánh thức."
+      }
+     ],
+     "cases": [
+      {
+       "q": "Y lệnh paracetamol 15 mg/kg cho trẻ 12 kg. Thuốc dạng siro 120 mg/5 ml. Thể tích cần cho trẻ uống là bao nhiêu?",
+       "options": [
+        "3,75 ml",
+        "7,5 ml",
+        "15 ml",
+        "1,5 ml"
+       ],
+       "answer": 1,
+       "explain": "Liều = 15 × 12 = 180 mg. 180 mg ÷ (120 mg/5 ml) = 7,5 ml. Dùng xi lanh uống chia vạch và kiểm tra lại phép tính."
+      }
+     ],
+     "activities": [
+      {
+       "type": "sort",
+       "title": "Xếp dấu hiệu vào cạnh của tam giác PAT",
+       "groups": [
+        {
+         "name": "Vẻ ngoài",
+         "items": [
+          "Trương lực",
+          "Tương tác",
+          "Ánh nhìn",
+          "Lời nói / tiếng khóc"
+         ]
+        },
+        {
+         "name": "Công thở",
+         "items": [
+          "Rút lõm lồng ngực",
+          "Phập phồng cánh mũi",
+          "Thở rên"
+         ]
+        },
+        {
+         "name": "Tuần hoàn da",
+         "items": [
+          "Da tái",
+          "Nổi vân tím",
+          "Tím tái"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép tuổi với ngưỡng thở nhanh (QĐ 101/QĐ-BYT)",
+       "pairs": [
+        {
+         "a": "Dưới 2 tháng",
+         "b": "≥ 60 lần/phút"
+        },
+        {
+         "a": "2–12 tháng",
+         "b": "≥ 50 lần/phút"
+        },
+        {
+         "a": "1–5 tuổi",
+         "b": "≥ 40 lần/phút"
+        },
+        {
+         "a": "Trên 5 tuổi",
+         "b": "≥ 30 lần/phút"
+        }
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép thang điểm đau với đối tượng",
+       "pairs": [
+        {
+         "a": "FLACC",
+         "b": "Trẻ nhỏ / chưa nói được"
+        },
+        {
+         "a": "Thang khuôn mặt Wong–Baker",
+         "b": "Trẻ khoảng từ 3 tuổi"
+        },
+        {
+         "a": "Thang số 0–10",
+         "b": "Trẻ lớn"
+        }
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Nhi khoa",
+       "cards": [
+        {
+         "front": "PAT mất bao lâu?",
+         "back": "30–60 giây, đánh giá “từ xa”, chưa cần chạm vào trẻ."
+        },
+        {
+         "front": "Đếm nhịp thở thế nào?",
+         "back": "Đủ 1 phút khi trẻ nằm yên, không khóc."
+        },
+        {
+         "front": "Đo liều thuốc uống bằng gì?",
+         "back": "Xi lanh uống chia vạch – không dùng thìa ăn."
+        },
+        {
+         "front": "Thuốc nguy cơ cao",
+         "back": "Kiểm tra chéo độc lập bởi người thứ hai."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "kuRl03jEi6o",
+       "title": "Khi nào cần đưa trẻ đi cấp cứu ngay? Những dấu hiệu quan trọng",
+       "channel": "Bệnh viện FV",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "mLyqluGWRMg",
+       "title": "Dấu hiệu bệnh nguy hiểm ở trẻ bố mẹ nên biết",
+       "channel": "Bệnh viện Đa khoa Tâm Anh",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "rxmQagSLX-Q",
+       "title": "Cách theo dõi nhịp thở ở trẻ bị viêm phổi",
+       "channel": "Bệnh viện Đa khoa Tâm Anh",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "ZV-ItIkvDXE",
+       "title": "Tam giác đánh giá nhi khoa – cách nhanh nhất để đánh giá trẻ",
+       "channel": "Don’t Forget The Bubbles",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "Jxk7OhtcqaU",
+       "title": "Giới thiệu tam giác đánh giá nhi khoa (PAT)",
+       "channel": "EMS1",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "6Y_bhirYroo",
+       "title": "Dấu hiệu suy hô hấp ở trẻ em",
+       "channel": "TomHan",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      }
+     ],
+     "references": [
+      {
+       "code": "Quyết định 3312/QĐ-BYT",
+       "title": "Hướng dẫn chẩn đoán, điều trị một số bệnh thường gặp ở trẻ em",
+       "date": "Ban hành 07/08/2015",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3312-QD-BYT-tai-lieu-chuyen-mon-Huong-dan-chan-doan-dieu-tri-benh-thuong-gap-o-tre-em-290444.aspx"
+      },
+      {
+       "code": "Quyết định 101/QĐ-BYT",
+       "title": "Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em",
+       "date": "Ban hành 09/01/2014",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-101-QD-BYT-nam-2014-huong-dan-xu-tri-viem-phoi-cong-dong-o-tre-em-220941.aspx"
+      },
+      {
+       "code": "Quyết định 5992/QĐ-BYT",
+       "title": "Hướng dẫn kiểm soát nhiễm khuẩn trong chăm sóc trẻ sơ sinh",
+       "date": "Năm 2019",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5992-QD-BYT-2019-Huong-dan-kiem-soat-nhiem-khuan-trong-cham-soc-tre-so-sinh-433951.aspx"
+      },
+      {
+       "code": "Quyết định 4487/QĐ-BYT",
+       "title": "Hướng dẫn chẩn đoán, điều trị suy dinh dưỡng cấp tính ở trẻ em",
+       "date": "Năm 2016",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-4487-QD-BYT-huong-dan-chan-doan-dieu-tri-benh-suy-dinh-duong-cap-tinh-o-tre-em-2016-320200.aspx"
+      },
+      {
+       "code": "Thông tư 43/2018/TT-BYT",
+       "title": "Hướng dẫn phòng ngừa sự cố y khoa trong cơ sở khám bệnh, chữa bệnh",
+       "date": "Hiệu lực 01/03/2019",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-43-2018-TT-BYT-huong-dan-phong-ngua-su-co-y-khoa-trong-co-so-kham-benh-chua-benh-366845.aspx"
+      },
+      {
+       "title": "PubMed – nghiên cứu mới",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pediatric%20nursing%20assessment%20OR%20pediatric%20medication%20safety"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Tam giác đánh giá nhi khoa (PAT) gồm 3 thành phần nào?",
+       "options": [
+        "Vẻ ngoài – công thở – tuần hoàn da",
+        "Mạch – huyết áp – nhiệt độ",
+        "Cân nặng – chiều cao – vòng đầu",
+        "Ăn – ngủ – chơi"
+       ],
+       "answer": 0,
+       "explain": "PAT: vẻ ngoài, công thở, tuần hoàn da – đánh giá nhanh từ xa."
+      },
+      {
+       "q": "PAT được thực hiện trong khoảng thời gian bao lâu?",
+       "options": [
+        "30–60 giây",
+        "5–10 phút",
+        "15 phút",
+        "1 giờ"
+       ],
+       "answer": 0,
+       "explain": "PAT là đánh giá nhanh ban đầu, khoảng 30–60 giây."
+      },
+      {
+       "q": "Dấu hiệu nào là dấu hiệu nguy hiểm toàn thân ở trẻ?",
+       "options": [
+        "Hắt hơi",
+        "Không uống hoặc không bú được",
+        "Chảy nước mũi trong",
+        "Ăn ít hơn một bữa"
+       ],
+       "answer": 1,
+       "explain": "Không uống/bú được, nôn tất cả, co giật, li bì là dấu hiệu nguy hiểm."
+      },
+      {
+       "q": "Ngưỡng thở nhanh ở trẻ từ 1 đến 5 tuổi theo Quyết định 101/QĐ-BYT là?",
+       "options": [
+        "≥ 30 lần/phút",
+        "≥ 40 lần/phút",
+        "≥ 50 lần/phút",
+        "≥ 60 lần/phút"
+       ],
+       "answer": 1,
+       "explain": "1–5 tuổi: ≥ 40 lần/phút."
+      },
+      {
+       "q": "Ngưỡng thở nhanh ở trẻ dưới 2 tháng tuổi là?",
+       "options": [
+        "≥ 40 lần/phút",
+        "≥ 50 lần/phút",
+        "≥ 60 lần/phút",
+        "≥ 30 lần/phút"
+       ],
+       "answer": 2,
+       "explain": "Dưới 2 tháng: ≥ 60 lần/phút."
+      },
+      {
+       "q": "Cách đếm nhịp thở đúng ở trẻ nhỏ là?",
+       "options": [
+        "Đếm 15 giây rồi nhân 4 khi trẻ đang khóc",
+        "Đếm đủ 1 phút khi trẻ nằm yên",
+        "Ước lượng bằng mắt",
+        "Chỉ đếm khi trẻ ngủ sâu sau dùng thuốc an thần"
+       ],
+       "answer": 1,
+       "explain": "Nhịp thở trẻ không đều – cần đếm đủ 1 phút khi trẻ yên."
+      },
+      {
+       "q": "Biện pháp an toàn quan trọng khi dùng thuốc nguy cơ cao cho trẻ là?",
+       "options": [
+        "Kiểm tra chéo độc lập bởi người thứ hai",
+        "Ước lượng liều theo tuổi",
+        "Dùng thìa ăn để đo",
+        "Pha sẵn nhiều liều cho cả ngày"
+       ],
+       "answer": 0,
+       "explain": "Kiểm tra chéo độc lập giúp phát hiện sai sót tính liều."
+      },
+      {
+       "q": "Trẻ 10 kg, y lệnh thuốc 10 mg/kg/lần. Liều mỗi lần là?",
+       "options": [
+        "10 mg",
+        "50 mg",
+        "100 mg",
+        "1000 mg"
+       ],
+       "answer": 2,
+       "explain": "10 mg/kg × 10 kg = 100 mg."
+      },
+      {
+       "q": "Thang điểm đau phù hợp cho trẻ nhỏ chưa nói được là?",
+       "options": [
+        "FLACC",
+        "Glasgow",
+        "Braden",
+        "APGAR"
+       ],
+       "answer": 0,
+       "explain": "FLACC đánh giá đau qua nét mặt, chân, hoạt động, khóc, khả năng dỗ dành."
+      },
+      {
+       "q": "Phương pháp \"teach-back\" trong giáo dục cha mẹ là gì?",
+       "options": [
+        "Đề nghị cha mẹ nhắc lại/làm lại để kiểm tra mức hiểu",
+        "Đưa tờ rơi rồi kết thúc",
+        "Chỉ nói một lần thật nhanh",
+        "Hỏi cha mẹ có câu hỏi không rồi kết thúc"
+       ],
+       "answer": 0,
+       "explain": "Teach-back xác nhận gia đình hiểu đúng hướng dẫn."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cn-cham-soc-vet-thuong",
+   "courseId": "cap-nhat",
+   "position": 2,
+   "image": "img/cn-cham-soc-vet-thuong.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Chăm sóc vết thương",
+     "summary": "Lành thương, đánh giá vết thương, thay băng vô khuẩn, phòng và phân độ loét do tì đè.",
+     "objectives": [
+      "Mô tả các giai đoạn lành thương và yếu tố ảnh hưởng",
+      "Đánh giá và ghi chép vết thương có hệ thống (TIME)",
+      "Thực hiện thay băng đúng kỹ thuật vô khuẩn",
+      "Đánh giá nguy cơ, phân độ và phòng ngừa loét do tì đè",
+      "Phát hiện sớm nhiễm khuẩn vết mổ và tuân thủ kiểm soát nhiễm khuẩn"
+     ],
+     "sections": [
+      {
+       "heading": "Phân loại và quá trình lành thương",
+       "points": [
+        "Vết thương cấp (vết mổ, chấn thương) và vết thương mạn (loét tì đè, loét bàn chân đái tháo đường, loét do mạch máu).",
+        "4 giai đoạn lành thương: cầm máu → viêm → tăng sinh (mô hạt) → tái tạo/hoàn thiện sẹo.",
+        "Yếu tố làm chậm lành: suy dinh dưỡng, thiếu máu nuôi, đường huyết cao, nhiễm khuẩn, áp lực kéo dài, hút thuốc, một số thuốc (ví dụ corticoid).",
+        "Môi trường ẩm phù hợp giúp vết thương lành tốt hơn so với để khô."
+       ]
+      },
+      {
+       "heading": "Đánh giá vết thương – khung TIME",
+       "points": [
+        "Ghi vị trí, kích thước (dài × rộng × sâu, cm), đường hầm/khoang dưới da.",
+        "T – Tissue (nền vết thương): mô hạt đỏ, mô fibrin vàng, mô hoại tử đen.",
+        "I – Infection/Inflammation: sưng, nóng, đỏ, đau tăng, dịch mủ, mùi hôi, sốt.",
+        "M – Moisture: lượng, màu, tính chất dịch tiết; da xung quanh có bị ẩm loét không.",
+        "E – Edge: bờ vết thương có tiến triển, cuộn mép hay bong tách.",
+        "Đánh giá đau trước, trong và sau thay băng; chụp ảnh theo quy định của bệnh viện."
+       ],
+       "figure": {
+        "src": "img/fig/cn-time.svg",
+        "caption": "Khung đánh giá vết thương TIME"
+       }
+      },
+      {
+       "heading": "Thay băng vô khuẩn",
+       "points": [
+        "Kiểm tra y lệnh, giải thích cho người bệnh, dùng thuốc giảm đau trước nếu cần.",
+        "Vệ sinh tay; dùng găng sạch tháo băng cũ, quan sát băng cũ; vệ sinh tay và dùng găng/dụng cụ vô khuẩn để chăm sóc.",
+        "Rửa vết thương bằng dung dịch theo y lệnh (thường NaCl 0,9%), đi từ vùng sạch đến vùng bẩn; tránh chà xát mạnh lên mô hạt.",
+        "Chọn băng phù hợp lượng dịch và nền vết thương; băng che phủ rộng hơn mép vết thương (Quyết định 1530/QĐ-BYT nêu tối thiểu 2,5 cm cho loét bàn chân đái tháo đường).",
+        "Ghi hồ sơ: ngày giờ, tình trạng vết thương, dịch, phản ứng người bệnh, người thực hiện; xử lý chất thải đúng quy định."
+       ]
+      },
+      {
+       "heading": "Loét do tì đè – phân độ và phòng ngừa",
+       "points": [
+        "Độ 1: da còn nguyên vẹn, vùng đỏ không mất đi khi ấn. Độ 2: mất một phần chiều dày da, nền hồng/đỏ, có thể là bọng nước.",
+        "Độ 3: mất toàn bộ chiều dày da, có thể thấy mỡ dưới da. Độ 4: lộ cân, cơ, gân hoặc xương.",
+        "Không phân độ được: nền bị che bởi mô hoại tử/giả mạc. Tổn thương mô sâu: vùng tím sẫm/đỏ sẫm không mất khi ấn.",
+        "Đánh giá nguy cơ bằng thang Braden (6–23 điểm; điểm càng thấp nguy cơ càng cao, thường ≤ 18 là có nguy cơ).",
+        "Phòng ngừa: thay đổi tư thế định kỳ theo kế hoạch cá nhân (thường khoảng 2 giờ/lần), đệm phân tán áp lực, nâng gót, giữ da khô sạch, không xoa bóp vùng da đỏ, bảo đảm dinh dưỡng."
+       ]
+      },
+      {
+       "heading": "Nhiễm khuẩn vết mổ và kiểm soát nhiễm khuẩn",
+       "points": [
+        "Theo dõi dấu hiệu nhiễm khuẩn vết mổ: sưng nóng đỏ đau tăng, chảy dịch mủ, toác vết mổ, sốt.",
+        "Vệ sinh tay là biện pháp hiệu quả nhất phòng lây truyền (Quyết định 3671/QĐ-BYT, 3916/QĐ-BYT).",
+        "Tuân thủ quy định kiểm soát nhiễm khuẩn của Thông tư 16/2018/TT-BYT; báo cáo nhiễm khuẩn bệnh viện theo quy trình.",
+        "Giáo dục người bệnh giữ băng khô sạch và dấu hiệu cần báo ngay."
+       ]
+      }
+     ],
+     "selfCheck": [
+      {
+       "q": "TIME là viết tắt của những gì?",
+       "a": "Tissue (nền mô) – Infection/Inflammation (nhiễm khuẩn/viêm) – Moisture (độ ẩm/dịch) – Edge (bờ vết thương)."
+      },
+      {
+       "q": "Phân biệt loét tì đè độ 1 và độ 2.",
+       "a": "Độ 1: da nguyên vẹn, đỏ không mất khi ấn. Độ 2: mất một phần chiều dày da, nền hồng/đỏ hoặc bọng nước."
+      },
+      {
+       "q": "Thang Braden đánh giá gì?",
+       "a": "Nguy cơ loét do tì đè (6 tiêu chí, 6–23 điểm; điểm thấp = nguy cơ cao)."
+      }
+     ],
+     "cases": [
+      {
+       "q": "Người bệnh nằm lâu, vùng cùng cụt có mảng đỏ, da còn nguyên, ấn vào không trắng ra. Nhận định và xử trí phù hợp nhất?",
+       "options": [
+        "Loét tì đè độ 1: giảm áp lực vùng này, thay đổi tư thế theo kế hoạch, bảo vệ da, đánh giá Braden",
+        "Loét độ 3: cần cắt lọc ngay",
+        "Bình thường: xoa bóp mạnh vùng đỏ cho lưu thông máu",
+        "Loét độ 4: báo phẫu thuật"
+       ],
+       "answer": 0,
+       "explain": "Da nguyên vẹn, đỏ không mất khi ấn là độ 1. Không xoa bóp vùng da đỏ; cần giảm áp lực và lập kế hoạch phòng ngừa."
+      }
+     ],
+     "activities": [
+      {
+       "type": "match",
+       "title": "Ghép chữ cái TIME với nội dung đánh giá",
+       "pairs": [
+        {
+         "a": "T – Tissue",
+         "b": "Nền vết thương: mô hạt, fibrin, hoại tử"
+        },
+        {
+         "a": "I – Infection",
+         "b": "Sưng, nóng, đỏ, đau tăng, dịch mủ, mùi hôi"
+        },
+        {
+         "a": "M – Moisture",
+         "b": "Lượng, màu, tính chất dịch tiết"
+        },
+        {
+         "a": "E – Edge",
+         "b": "Bờ: tiến triển, cuộn mép, bong tách"
+        }
+       ]
+      },
+      {
+       "type": "order",
+       "title": "Sắp xếp 4 giai đoạn lành thương",
+       "items": [
+        "Cầm máu",
+        "Viêm",
+        "Tăng sinh (mô hạt)",
+        "Tái tạo / hoàn thiện sẹo"
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép độ loét do tì đè với mô tả",
+       "pairs": [
+        {
+         "a": "Độ 1",
+         "b": "Da nguyên vẹn, vùng đỏ không mất khi ấn"
+        },
+        {
+         "a": "Độ 2",
+         "b": "Mất một phần chiều dày da, có thể là bọng nước"
+        },
+        {
+         "a": "Độ 3",
+         "b": "Mất toàn bộ chiều dày da, có thể thấy mỡ"
+        },
+        {
+         "a": "Độ 4",
+         "b": "Lộ cân, cơ, gân hoặc xương"
+        }
+       ]
+      },
+      {
+       "type": "sort",
+       "title": "Nên làm hay không nên làm để phòng loét?",
+       "groups": [
+        {
+         "name": "Nên làm",
+         "items": [
+          "Thay đổi tư thế định kỳ",
+          "Đệm phân tán áp lực",
+          "Nâng gót",
+          "Giữ da khô sạch",
+          "Bảo đảm dinh dưỡng"
+         ]
+        },
+        {
+         "name": "Không nên",
+         "items": [
+          "Xoa bóp vùng da đỏ"
+         ]
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "t3sYy4iuX3M",
+       "title": "Quy trình thay băng rửa vết thương sạch",
+       "channel": "Bệnh viện Sản Nhi Nghệ An",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "ielq6gYI5YI",
+       "title": "Chăm sóc loét tì đè ở người bệnh liệt giường",
+       "channel": "Bệnh viện Ung Bướu Hà Nội",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "wOUucm26LFI",
+       "title": "Thay băng vết thương hở: tưới rửa, chèn gạc",
+       "channel": "Điều Dưỡng FYR",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "0vRFW2bsKpM",
+       "title": "Thay băng vết thương vô khuẩn – kỹ năng điều dưỡng",
+       "channel": "Level Up RN",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "UHfZL5W9FEc",
+       "title": "Loét do tì đè: yếu tố nguy cơ, phòng ngừa và phân độ",
+       "channel": "Level Up RN",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "62Ams1tb48Q",
+       "title": "Vệ sinh tay đúng kỹ thuật 6 bước WHO",
+       "channel": "ETHIOMEDFLIX",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      }
+     ],
+     "references": [
+      {
+       "code": "Quyết định 1530/QĐ-BYT",
+       "title": "Hướng dẫn chẩn đoán, điều trị loét bàn chân do đái tháo đường (có quy trình thay băng)",
+       "date": "Năm 2023",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-1530-QD-BYT-2023-Huong-dan-chan-doan-dieu-tri-Loet-ban-chan-do-dai-thao-duong-561177.aspx"
+      },
+      {
+       "code": "Quyết định 3916/QĐ-BYT",
+       "title": "Các hướng dẫn kiểm soát nhiễm khuẩn (có nhiễm khuẩn vết mổ, vệ sinh tay)",
+       "date": "Ban hành 28/08/2017",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3916-QD-BYT-2017-Huong-dan-kiem-soat-nhiem-khuan-trong-co-so-kham-chua-benh-365289.aspx"
+      },
+      {
+       "code": "Quyết định 3671/QĐ-BYT",
+       "title": "Các hướng dẫn kiểm soát nhiễm khuẩn (phòng ngừa chuẩn, vệ sinh tay, tiêm an toàn…)",
+       "date": "Ban hành 27/09/2012",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3671-QD-BYT-2012-Huong-dan-kiem-soat-nhiem-khuan-205394.aspx"
+      },
+      {
+       "code": "Thông tư 16/2018/TT-BYT",
+       "title": "Quy định về kiểm soát nhiễm khuẩn trong cơ sở khám bệnh, chữa bệnh",
+       "date": "Hiệu lực 01/10/2018",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-16-2018-TT-BYT-quy-dinh-ve-kiem-soat-nhiem-khuan-trong-co-so-kham-benh-chua-benh-389675.aspx"
+      },
+      {
+       "title": "PubMed – nghiên cứu mới",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=wound%20care%20nursing%20OR%20pressure%20injury%20prevention"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Thứ tự đúng các giai đoạn lành thương là?",
+       "options": [
+        "Viêm → cầm máu → tái tạo → tăng sinh",
+        "Cầm máu → viêm → tăng sinh → tái tạo",
+        "Tăng sinh → viêm → cầm máu → tái tạo",
+        "Tái tạo → tăng sinh → viêm → cầm máu"
+       ],
+       "answer": 1,
+       "explain": "Cầm máu → viêm → tăng sinh → tái tạo/hoàn thiện."
+      },
+      {
+       "q": "Chữ \"M\" trong khung đánh giá TIME là gì?",
+       "options": [
+        "Moisture – độ ẩm, dịch tiết",
+        "Medication – thuốc",
+        "Mobility – vận động",
+        "Measurement – đo đạc"
+       ],
+       "answer": 0,
+       "explain": "TIME: Tissue, Infection/Inflammation, Moisture, Edge."
+      },
+      {
+       "q": "Kích thước vết thương nên được ghi như thế nào?",
+       "options": [
+        "Dài × rộng × sâu (cm)",
+        "Chỉ ghi \"to\" hoặc \"nhỏ\"",
+        "So sánh với đồng xu",
+        "Không cần ghi"
+       ],
+       "answer": 0,
+       "explain": "Đo dài × rộng × sâu bằng cm để theo dõi tiến triển."
+      },
+      {
+       "q": "Khi rửa vết thương, nguyên tắc đúng là?",
+       "options": [
+        "Từ vùng bẩn ra vùng sạch",
+        "Từ vùng sạch đến vùng bẩn",
+        "Chà mạnh lên mô hạt",
+        "Dùng lại gạc nhiều lần"
+       ],
+       "answer": 1,
+       "explain": "Đi từ sạch đến bẩn để tránh đưa vi khuẩn vào vết thương."
+      },
+      {
+       "q": "Loét tì đè độ 1 có đặc điểm nào?",
+       "options": [
+        "Da nguyên vẹn, vùng đỏ không mất đi khi ấn",
+        "Lộ xương",
+        "Mất toàn bộ chiều dày da",
+        "Nền phủ hoại tử đen"
+       ],
+       "answer": 0,
+       "explain": "Độ 1: da nguyên vẹn, đỏ không mất khi ấn."
+      },
+      {
+       "q": "Loét tì đè lộ cân, cơ, gân hoặc xương là độ mấy?",
+       "options": [
+        "Độ 1",
+        "Độ 2",
+        "Độ 3",
+        "Độ 4"
+       ],
+       "answer": 3,
+       "explain": "Độ 4: mất toàn bộ chiều dày mô, lộ cân, cơ, gân, xương."
+      },
+      {
+       "q": "Theo thang Braden, điều nào đúng?",
+       "options": [
+        "Điểm càng cao nguy cơ càng cao",
+        "Điểm càng thấp nguy cơ loét càng cao",
+        "Chỉ dùng cho trẻ sơ sinh",
+        "Đánh giá mức độ đau"
+       ],
+       "answer": 1,
+       "explain": "Braden 6–23 điểm; điểm thấp = nguy cơ cao."
+      },
+      {
+       "q": "Biện pháp nào KHÔNG nên làm khi phòng loét tì đè?",
+       "options": [
+        "Thay đổi tư thế theo kế hoạch",
+        "Dùng đệm phân tán áp lực",
+        "Xoa bóp mạnh vùng da đã đỏ",
+        "Giữ da khô sạch"
+       ],
+       "answer": 2,
+       "explain": "Không xoa bóp vùng da đỏ vì có thể làm tổn thương mô thêm."
+      },
+      {
+       "q": "Dấu hiệu gợi ý nhiễm khuẩn vết mổ là?",
+       "options": [
+        "Sưng nóng đỏ đau tăng, chảy dịch mủ, sốt",
+        "Vết mổ khô, liền tốt",
+        "Ngứa nhẹ khi lên da non",
+        "Chỉ khâu còn nguyên"
+       ],
+       "answer": 0,
+       "explain": "Cần báo bác sĩ và theo dõi khi có dấu hiệu nhiễm khuẩn."
+      },
+      {
+       "q": "Biện pháp hiệu quả nhất để phòng lây truyền nhiễm khuẩn trong chăm sóc là?",
+       "options": [
+        "Vệ sinh tay đúng thời điểm và kỹ thuật",
+        "Dùng kháng sinh dự phòng cho mọi người bệnh",
+        "Đeo hai lớp găng mọi lúc",
+        "Mở cửa sổ phòng bệnh"
+       ],
+       "answer": 0,
+       "explain": "Vệ sinh tay là nền tảng của phòng ngừa chuẩn (Quyết định 3671/QĐ-BYT)."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cn-ho-hap-nhi",
+   "courseId": "cap-nhat",
+   "position": 3,
+   "image": "img/cn-ho-hap-nhi.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Hô hấp nhi",
+     "summary": "Đánh giá công thở, viêm phổi, viêm tiểu phế quản, hen và nhận biết suy hô hấp ở trẻ.",
+     "objectives": [
+      "Đánh giá công thở và nhận biết thở nhanh, rút lõm lồng ngực",
+      "Chăm sóc trẻ viêm phổi cộng đồng theo Quyết định 101/QĐ-BYT",
+      "Chăm sóc nâng đỡ trẻ viêm tiểu phế quản",
+      "Hướng dẫn kỹ thuật dùng bình xịt định liều với buồng đệm cho trẻ hen",
+      "Nhận biết dấu hiệu suy hô hấp và báo động kịp thời"
+     ],
+     "sections": [
+      {
+       "heading": "Đánh giá công thở ở trẻ",
+       "points": [
+        "Đếm nhịp thở đủ 1 phút khi trẻ nằm yên; so với ngưỡng thở nhanh theo tuổi (dưới 2 tháng ≥ 60; 2–12 tháng ≥ 50; 1–5 tuổi ≥ 40; trên 5 tuổi ≥ 30 lần/phút).",
+        "Quan sát: rút lõm lồng ngực, co kéo hõm ức, phập phồng cánh mũi, thở rên, đầu gật gù theo nhịp thở.",
+        "Nghe tiếng thở bất thường: khò khè (thì thở ra), thở rít (thì hít vào).",
+        "Đo SpO₂ với đầu dò đúng cỡ; đánh giá màu da, ý thức, khả năng bú/ăn."
+       ]
+      },
+      {
+       "heading": "Viêm phổi cộng đồng – Quyết định 101/QĐ-BYT (2014)",
+       "points": [
+        "Gợi ý viêm phổi: trẻ ho, sốt kèm thở nhanh và/hoặc rút lõm lồng ngực.",
+        "Viêm phổi nặng (có dấu hiệu nguy hiểm, SpO₂ thấp, rút lõm nặng…) cần điều trị nội trú.",
+        "Kháng sinh theo y lệnh; tài liệu nêu amoxicillin là lựa chọn ban đầu cho trẻ dưới 5 tuổi điều trị ngoại trú, hẹn khám lại sau khoảng 3 ngày.",
+        "Chăm sóc: thở oxy theo chỉ định, nằm đầu cao, làm thông thoáng mũi, hạ sốt, bảo đảm dịch và dinh dưỡng, theo dõi nhịp thở – SpO₂."
+       ]
+      },
+      {
+       "heading": "Viêm tiểu phế quản – Quyết định 3312/QĐ-BYT (2015)",
+       "points": [
+        "Thường gặp ở trẻ nhũ nhi, mùa lạnh ẩm; nguyên nhân hay gặp là virus (ví dụ RSV).",
+        "Điều trị chủ yếu là chăm sóc nâng đỡ: hút thông mũi, thở oxy khi SpO₂ thấp theo chỉ định, bảo đảm bú/dịch, theo dõi suy hô hấp.",
+        "Không dùng kháng sinh thường quy; khí dung giãn phế quản chỉ dùng theo chỉ định và đánh giá đáp ứng.",
+        "Ca nặng có thể cần hỗ trợ hô hấp (ví dụ oxy dòng cao qua mũi) theo chỉ định."
+       ]
+      },
+      {
+       "heading": "Hen ở trẻ em – kỹ thuật dùng thuốc",
+       "points": [
+        "Cơn hen: ho, khò khè, khó thở, nặng ngực; đánh giá mức độ và báo bác sĩ.",
+        "Thuốc cắt cơn (ví dụ salbutamol) qua bình xịt định liều có buồng đệm hoặc khí dung theo y lệnh; thở oxy nếu SpO₂ thấp.",
+        "Kỹ thuật bình xịt + buồng đệm: lắc bình, lắp vào buồng đệm, áp mặt nạ kín (trẻ nhỏ) hoặc ngậm kín, xịt 1 nhát, cho trẻ thở 5–6 nhịp; mỗi nhát lặp lại riêng.",
+        "Súc miệng sau khi dùng corticoid dạng hít; nhận diện và tránh yếu tố khởi phát (khói thuốc, bụi, nhiễm virus)."
+       ]
+      },
+      {
+       "heading": "Nhận biết suy hô hấp và giáo dục gia đình",
+       "points": [
+        "Dấu hiệu báo động: tím, SpO₂ thấp dù đang thở oxy, cơn ngừng thở, li bì, không bú được, rút lõm nặng, mệt cơ hô hấp.",
+        "Chuẩn bị sẵn dụng cụ hồi sức nhi đúng cỡ; báo động theo quy trình.",
+        "Hướng dẫn cha mẹ hút mũi, cho bú ít một nhiều lần, nhận biết dấu hiệu cần đưa trẻ đi khám ngay."
+       ]
+      }
+     ],
+     "selfCheck": [
+      {
+       "q": "Dấu hiệu nào gợi ý viêm phổi ở trẻ ho, sốt?",
+       "a": "Thở nhanh theo ngưỡng tuổi và/hoặc rút lõm lồng ngực."
+      },
+      {
+       "q": "Chăm sóc cốt lõi trong viêm tiểu phế quản là gì?",
+       "a": "Hút thông mũi, oxy khi SpO₂ thấp theo chỉ định, bảo đảm bú/dịch, theo dõi suy hô hấp; không dùng kháng sinh thường quy."
+      },
+      {
+       "q": "Cách dùng bình xịt định liều với buồng đệm cho trẻ nhỏ?",
+       "a": "Lắc bình – gắn buồng đệm – áp mặt nạ kín – xịt 1 nhát – cho thở 5–6 nhịp; lặp lại cho từng nhát."
+      }
+     ],
+     "cases": [
+      {
+       "q": "Trẻ 8 tháng, ho, sốt, nhịp thở đếm đủ 1 phút là 56 lần/phút, có rút lõm lồng ngực, SpO₂ 90%. Nhận định nào phù hợp nhất?",
+       "options": [
+        "Thở nhanh theo tuổi kèm rút lõm và SpO₂ thấp – nghi viêm phổi nặng, báo bác sĩ ngay và chuẩn bị oxy",
+        "Nhịp thở bình thường với trẻ 8 tháng",
+        "Chỉ cần hạ sốt rồi cho về",
+        "Chờ đến lần đo dấu hiệu sinh tồn tiếp theo"
+       ],
+       "answer": 0,
+       "explain": "Trẻ 2–12 tháng: ≥ 50 lần/phút là thở nhanh. Kèm rút lõm lồng ngực và SpO₂ thấp → dấu hiệu nặng, cần xử trí ngay."
+      }
+     ],
+     "activities": [
+      {
+       "type": "match",
+       "title": "Ghép tiếng thở với thì hô hấp",
+       "pairs": [
+        {
+         "a": "Khò khè",
+         "b": "Thì thở ra"
+        },
+        {
+         "a": "Thở rít",
+         "b": "Thì hít vào"
+        }
+       ]
+      },
+      {
+       "type": "order",
+       "title": "Sắp xếp kỹ thuật bình xịt + buồng đệm",
+       "items": [
+        "Lắc bình",
+        "Lắp vào buồng đệm",
+        "Áp mặt nạ kín hoặc ngậm kín",
+        "Xịt 1 nhát",
+        "Cho trẻ thở 5–6 nhịp"
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép bệnh với văn bản hướng dẫn",
+       "pairs": [
+        {
+         "a": "Viêm phổi cộng đồng",
+         "b": "Quyết định 101/QĐ-BYT (2014)"
+        },
+        {
+         "a": "Viêm tiểu phế quản",
+         "b": "Quyết định 3312/QĐ-BYT (2015)"
+        }
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Hô hấp nhi",
+       "cards": [
+        {
+         "front": "Ba việc cốt lõi trong viêm tiểu phế quản",
+         "back": "Mũi thông – bú được – SpO₂ đạt mục tiêu."
+        },
+        {
+         "front": "Kháng sinh trong viêm tiểu phế quản?",
+         "back": "Không dùng thường quy."
+        },
+        {
+         "front": "Sau corticoid dạng hít",
+         "back": "Súc miệng."
+        },
+        {
+         "front": "Trẻ thở chậm lại khi vẫn rút lõm",
+         "back": "Có thể là kiệt sức – không phải cải thiện."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "fXfjzfMMydE",
+       "title": "Cách đếm nhịp thở và nhận biết dấu hiệu rút lõm ngực",
+       "channel": "Nhi khoa Sunshine",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "QZWEXFxdvlU",
+       "title": "Dấu hiệu viêm phổi nặng ở trẻ sơ sinh",
+       "channel": "Bệnh viện ĐKQT Vinmec",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "bhZC5o2sZo0",
+       "title": "Sử dụng bình xịt định liều trong điều trị hen cấp ở trẻ",
+       "channel": "Bệnh viện Sản Nhi Phú Thọ",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "P2r-i8_M6rw",
+       "title": "Chăm sóc điều dưỡng trẻ viêm tiểu phế quản",
+       "channel": "The Hospital for Sick Children (SickKids)",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "6Y_bhirYroo",
+       "title": "Dấu hiệu suy hô hấp ở trẻ em",
+       "channel": "TomHan",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "Q6DciBzeWwM",
+       "title": "Hút mũi cho trẻ nhũ nhi",
+       "channel": "Maternal & Child Health ECHO",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      }
+     ],
+     "references": [
+      {
+       "code": "Quyết định 101/QĐ-BYT",
+       "title": "Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em",
+       "date": "Ban hành 09/01/2014",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-101-QD-BYT-nam-2014-huong-dan-xu-tri-viem-phoi-cong-dong-o-tre-em-220941.aspx"
+      },
+      {
+       "code": "Quyết định 3312/QĐ-BYT",
+       "title": "Hướng dẫn chẩn đoán, điều trị một số bệnh thường gặp ở trẻ em",
+       "date": "Ban hành 07/08/2015",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3312-QD-BYT-tai-lieu-chuyen-mon-Huong-dan-chan-doan-dieu-tri-benh-thuong-gap-o-tre-em-290444.aspx"
+      },
+      {
+       "title": "PubMed – nghiên cứu mới",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=bronchiolitis%20OR%20pediatric%20pneumonia%20OR%20childhood%20asthma%20nursing"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Ngưỡng thở nhanh ở trẻ 2–12 tháng tuổi là?",
+       "options": [
+        "≥ 40 lần/phút",
+        "≥ 50 lần/phút",
+        "≥ 60 lần/phút",
+        "≥ 30 lần/phút"
+       ],
+       "answer": 1,
+       "explain": "2–12 tháng: ≥ 50 lần/phút (Quyết định 101/QĐ-BYT)."
+      },
+      {
+       "q": "Ngưỡng thở nhanh ở trẻ trên 5 tuổi là?",
+       "options": [
+        "≥ 30 lần/phút",
+        "≥ 40 lần/phút",
+        "≥ 50 lần/phút",
+        "≥ 20 lần/phút"
+       ],
+       "answer": 0,
+       "explain": "Trên 5 tuổi: ≥ 30 lần/phút."
+      },
+      {
+       "q": "Khò khè thường nghe rõ ở thì nào?",
+       "options": [
+        "Thì thở ra",
+        "Thì hít vào",
+        "Chỉ khi nín thở",
+        "Không nghe được"
+       ],
+       "answer": 0,
+       "explain": "Khò khè là tiếng thở ra; thở rít là tiếng hít vào."
+      },
+      {
+       "q": "Dấu hiệu nào gợi ý trẻ thở gắng sức nặng?",
+       "options": [
+        "Rút lõm lồng ngực, thở rên, phập phồng cánh mũi",
+        "Ngủ ngon, bú tốt",
+        "Hắt hơi nhẹ",
+        "Ho khan vài tiếng"
+       ],
+       "answer": 0,
+       "explain": "Đây là dấu hiệu tăng công thở cần báo ngay."
+      },
+      {
+       "q": "Theo Quyết định 101/QĐ-BYT, kháng sinh lựa chọn ban đầu cho trẻ dưới 5 tuổi viêm phổi điều trị ngoại trú là?",
+       "options": [
+        "Amoxicillin",
+        "Ciprofloxacin",
+        "Vancomycin",
+        "Không dùng kháng sinh"
+       ],
+       "answer": 0,
+       "explain": "Tài liệu nêu amoxicillin (hoặc amoxicillin–clavulanic) uống là lựa chọn ban đầu; dùng theo y lệnh."
+      },
+      {
+       "q": "Trong viêm tiểu phế quản, điều nào đúng?",
+       "options": [
+        "Kháng sinh cho mọi trường hợp",
+        "Chăm sóc nâng đỡ là chính; không dùng kháng sinh thường quy",
+        "Cho trẻ nhịn bú để tránh sặc",
+        "Không cần hút mũi"
+       ],
+       "answer": 1,
+       "explain": "Điều trị chủ yếu nâng đỡ: thông mũi, oxy khi cần, bảo đảm dịch."
+      },
+      {
+       "q": "Viêm tiểu phế quản thường gặp ở nhóm tuổi nào?",
+       "options": [
+        "Trẻ nhũ nhi",
+        "Thanh thiếu niên",
+        "Người cao tuổi",
+        "Trẻ 10–15 tuổi"
+       ],
+       "answer": 0,
+       "explain": "Gặp chủ yếu ở trẻ nhũ nhi, mùa lạnh ẩm."
+      },
+      {
+       "q": "Khi dùng bình xịt định liều với buồng đệm cho trẻ nhỏ, cách đúng là?",
+       "options": [
+        "Xịt 4 nhát cùng lúc vào buồng đệm",
+        "Xịt 1 nhát, cho trẻ thở 5–6 nhịp qua mặt nạ kín",
+        "Không cần lắc bình",
+        "Xịt thẳng vào mắt trẻ"
+       ],
+       "answer": 1,
+       "explain": "Mỗi nhát xịt riêng, thở 5–6 nhịp qua buồng đệm."
+      },
+      {
+       "q": "Sau khi dùng corticoid dạng hít, cần hướng dẫn trẻ?",
+       "options": [
+        "Súc miệng",
+        "Uống thuốc ngủ",
+        "Nằm sấp 1 giờ",
+        "Không ăn trong 1 ngày"
+       ],
+       "answer": 0,
+       "explain": "Súc miệng giúp giảm nguy cơ nấm miệng, khàn tiếng."
+      },
+      {
+       "q": "Dấu hiệu nào là báo động suy hô hấp nặng ở trẻ?",
+       "options": [
+        "SpO₂ thấp dù đang thở oxy, li bì, cơn ngừng thở",
+        "Chảy nước mũi trong",
+        "Ho nhẹ về đêm",
+        "Sốt nhẹ 37,8 °C"
+       ],
+       "answer": 0,
+       "explain": "Cần báo động và chuẩn bị hồi sức ngay."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cn-tieu-hoa-nhi",
+   "courseId": "cap-nhat",
+   "position": 4,
+   "image": "img/cn-tieu-hoa-nhi.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Tiêu hóa nhi",
+     "summary": "Tiêu chảy cấp, đánh giá mất nước, phác đồ A–B–C, ORS, kẽm và dinh dưỡng.",
+     "objectives": [
+      "Định nghĩa tiêu chảy cấp, tiêu chảy kéo dài, lỵ",
+      "Đánh giá và phân loại mức độ mất nước",
+      "Thực hiện và hướng dẫn phác đồ A, B, C theo Quyết định 4121/QĐ-BYT",
+      "Pha, cho uống ORS và bổ sung kẽm đúng cách",
+      "Hướng dẫn dinh dưỡng, vệ sinh và dấu hiệu cần đưa trẻ đến khám ngay"
+     ],
+     "sections": [
+      {
+       "heading": "Định nghĩa và phân loại",
+       "points": [
+        "Tiêu chảy: đi ngoài phân lỏng từ 3 lần trở lên trong 24 giờ.",
+        "Tiêu chảy cấp: kéo dài dưới 14 ngày; tiêu chảy kéo dài: từ 14 ngày trở lên.",
+        "Lỵ: phân có máu – cần được khám và điều trị kháng sinh theo chỉ định.",
+        "Phần lớn tiêu chảy cấp không cần kháng sinh; không dùng thuốc cầm tiêu chảy cho trẻ."
+       ]
+      },
+      {
+       "heading": "Đánh giá mức độ mất nước",
+       "points": [
+        "Không mất nước: không đủ dấu hiệu để phân loại có mất nước.",
+        "Có mất nước (≥ 2 dấu hiệu): vật vã, kích thích; mắt trũng; uống háo hức, khát; nếp véo da mất chậm.",
+        "Mất nước nặng (≥ 2 dấu hiệu): li bì hoặc khó đánh thức; mắt trũng; không uống được hoặc uống kém; nếp véo da mất rất chậm (trên 2 giây).",
+        "Theo dõi thêm: số lần đi ngoài, nôn, nước tiểu, cân nặng, dấu hiệu sinh tồn."
+       ],
+       "figure": {
+        "src": "img/fig/cn-mat-nuoc.svg",
+        "caption": "Đánh giá mất nước → chọn phác đồ A, B, C"
+       }
+      },
+      {
+       "heading": "Phác đồ A – B – C (Quyết định 4121/QĐ-BYT)",
+       "points": [
+        "Phác đồ A (không mất nước, điều trị tại nhà): cho uống thêm dịch sau mỗi lần đi ngoài – dưới 24 tháng 50–100 ml; 2–10 tuổi 100–200 ml; trẻ lớn uống theo nhu cầu; bổ sung kẽm; tiếp tục ăn; hướng dẫn khi nào quay lại.",
+        "Phác đồ B (có mất nước): uống ORS tại cơ sở y tế khoảng 75 ml/kg trong 4 giờ; cho uống thêm nếu trẻ đòi; đánh giá lại sau 4 giờ để chọn phác đồ tiếp.",
+        "Phác đồ C (mất nước nặng): truyền tĩnh mạch nhanh theo y lệnh (thường Ringer lactat 100 ml/kg chia theo tuổi); cho uống ORS ngay khi trẻ uống được; đánh giá lại thường xuyên.",
+        "Điều dưỡng ghi chép lượng vào – ra và đánh giá lại theo đúng mốc thời gian."
+       ]
+      },
+      {
+       "heading": "ORS, kẽm và dinh dưỡng",
+       "points": [
+        "Pha ORS đúng lượng nước ghi trên gói, dùng nước sạch đã đun sôi để nguội; dung dịch đã pha dùng trong ngày (24 giờ).",
+        "Cho uống từng thìa hoặc ngụm nhỏ; nếu trẻ nôn, chờ khoảng 10 phút rồi cho uống chậm hơn.",
+        "Bổ sung kẽm 10–14 ngày: trẻ dưới 6 tháng 10 mg/ngày; từ 6 tháng trở lên 20 mg/ngày.",
+        "Tiếp tục cho bú mẹ và ăn bình thường, không pha loãng thức ăn; sau khi khỏi cho ăn thêm một bữa mỗi ngày ít nhất 2 tuần."
+       ]
+      },
+      {
+       "heading": "Vệ sinh, phòng bệnh và dấu hiệu cần đưa trẻ đến ngay",
+       "points": [
+        "Rửa tay bằng xà phòng sau khi thay tã, đi vệ sinh, trước khi chuẩn bị thức ăn; xử lý phân an toàn.",
+        "Đưa trẻ đến cơ sở y tế ngay khi: không uống/bú được, li bì, nôn tất cả, sốt cao, phân có máu, đi ngoài nhiều lần liên tục, uống kém.",
+        "Phòng bệnh: bú mẹ, nước sạch, vệ sinh thực phẩm, tiêm vắc xin (ví dụ rota) theo hướng dẫn."
+       ]
+      }
+     ],
+     "selfCheck": [
+      {
+       "q": "Thế nào là mất nước nặng?",
+       "a": "Có ≥ 2 dấu hiệu: li bì/khó đánh thức; mắt trũng; không uống được hoặc uống kém; nếp véo da mất rất chậm (> 2 giây)."
+      },
+      {
+       "q": "Lượng ORS trong phác đồ B?",
+       "a": "Khoảng 75 ml/kg trong 4 giờ, rồi đánh giá lại."
+      },
+      {
+       "q": "Liều kẽm cho trẻ tiêu chảy?",
+       "a": "Dưới 6 tháng: 10 mg/ngày; từ 6 tháng: 20 mg/ngày; trong 10–14 ngày."
+      }
+     ],
+     "cases": [
+      {
+       "q": "Trẻ 10 kg tiêu chảy 2 ngày, vật vã, mắt trũng, uống háo hức, nếp véo da mất chậm. Xử trí phù hợp?",
+       "options": [
+        "Có mất nước – phác đồ B: ORS khoảng 750 ml trong 4 giờ, đánh giá lại sau 4 giờ",
+        "Không mất nước – cho về nhà ngay",
+        "Mất nước nặng – nhịn ăn hoàn toàn",
+        "Dùng thuốc cầm tiêu chảy"
+       ],
+       "answer": 0,
+       "explain": "Có ≥ 2 dấu hiệu mất nước → phác đồ B: 75 ml/kg × 10 kg = 750 ml ORS trong 4 giờ, rồi đánh giá lại. Không dùng thuốc cầm tiêu chảy cho trẻ."
+      }
+     ],
+     "activities": [
+      {
+       "type": "sort",
+       "title": "Xếp dấu hiệu vào mức độ mất nước",
+       "groups": [
+        {
+         "name": "Có mất nước",
+         "items": [
+          "Vật vã, kích thích",
+          "Uống háo hức, khát",
+          "Nếp véo da mất chậm"
+         ]
+        },
+        {
+         "name": "Mất nước nặng",
+         "items": [
+          "Li bì, khó đánh thức",
+          "Không uống được / uống kém",
+          "Nếp véo da mất rất chậm (> 2 giây)"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép mức độ mất nước với phác đồ",
+       "pairs": [
+        {
+         "a": "Không mất nước",
+         "b": "Phác đồ A – điều trị tại nhà"
+        },
+        {
+         "a": "Có mất nước",
+         "b": "Phác đồ B – ORS tại cơ sở y tế"
+        },
+        {
+         "a": "Mất nước nặng",
+         "b": "Phác đồ C – truyền tĩnh mạch theo y lệnh"
+        }
+       ]
+      },
+      {
+       "type": "match",
+       "title": "Ghép khái niệm với định nghĩa",
+       "pairs": [
+        {
+         "a": "Tiêu chảy",
+         "b": "Phân lỏng ≥ 3 lần trong 24 giờ"
+        },
+        {
+         "a": "Tiêu chảy cấp",
+         "b": "Kéo dài dưới 14 ngày"
+        },
+        {
+         "a": "Tiêu chảy kéo dài",
+         "b": "Từ 14 ngày trở lên"
+        },
+        {
+         "a": "Lỵ",
+         "b": "Phân có máu"
+        }
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Tiêu chảy",
+       "cards": [
+        {
+         "front": "ORS đã pha dùng trong bao lâu?",
+         "back": "Trong ngày (24 giờ)."
+        },
+        {
+         "front": "Trẻ nôn khi uống ORS",
+         "back": "Chờ khoảng 10 phút rồi cho uống chậm hơn."
+        },
+        {
+         "front": "Liều kẽm",
+         "back": "Dưới 6 tháng 10 mg/ngày; từ 6 tháng 20 mg/ngày; 10–14 ngày."
+        },
+        {
+         "front": "Ăn uống khi tiêu chảy",
+         "back": "Không nhịn ăn, không pha loãng, tiếp tục bú mẹ."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "Xt57ej5pCIo",
+       "title": "Hướng dẫn cách pha dung dịch Oresol",
+       "channel": "Khoa Dược – Bệnh viện Nhi Trung ương",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "dfNP4WTFXKE",
+       "title": "Cẩn trọng bệnh tiêu chảy cấp ở trẻ",
+       "channel": "Bệnh viện Đại học Y Dược TP.HCM",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "ER3U5oKer6U",
+       "title": "Tiêu chảy cấp ở trẻ em",
+       "channel": "Bệnh viện An Bình",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "hWeQat-iRO0",
+       "title": "Pha và cho uống dung dịch bù nước (ORS)",
+       "channel": "Global Health Media Project",
+       "note": "Tiếng Anh – có phụ đề nhiều thứ tiếng",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "URNNeH-H7nI",
+       "title": "Kỹ thuật vệ sinh tay 7 bước (hoạt hình 3D)",
+       "channel": "Medcare Learning",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      }
+     ],
+     "references": [
+      {
+       "code": "Quyết định 4121/QĐ-BYT",
+       "title": "Tài liệu hướng dẫn xử trí tiêu chảy ở trẻ em",
+       "date": "Ban hành 28/10/2009",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-4121-QD-BYT-tai-lieu-huong-dan-xu-tri-tieu-chay-o-tre-em-97874.aspx"
+      },
+      {
+       "code": "Quyết định 3312/QĐ-BYT",
+       "title": "Hướng dẫn chẩn đoán, điều trị một số bệnh thường gặp ở trẻ em",
+       "date": "Ban hành 07/08/2015",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3312-QD-BYT-tai-lieu-chuyen-mon-Huong-dan-chan-doan-dieu-tri-benh-thuong-gap-o-tre-em-290444.aspx"
+      },
+      {
+       "code": "Quyết định 4487/QĐ-BYT",
+       "title": "Hướng dẫn chẩn đoán, điều trị suy dinh dưỡng cấp tính ở trẻ em",
+       "date": "Năm 2016",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-4487-QD-BYT-huong-dan-chan-doan-dieu-tri-benh-suy-dinh-duong-cap-tinh-o-tre-em-2016-320200.aspx"
+      },
+      {
+       "title": "PubMed – nghiên cứu mới",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pediatric%20acute%20gastroenteritis%20OR%20oral%20rehydration%20OR%20zinc%20diarrhea"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Tiêu chảy được định nghĩa là?",
+       "options": [
+        "Đi ngoài phân lỏng ≥ 3 lần trong 24 giờ",
+        "Đi ngoài 1 lần phân mềm",
+        "Táo bón 3 ngày",
+        "Nôn 2 lần"
+       ],
+       "answer": 0,
+       "explain": "Định nghĩa theo hướng dẫn: phân lỏng ≥ 3 lần/24 giờ."
+      },
+      {
+       "q": "Tiêu chảy kéo dài là tiêu chảy kéo dài từ bao nhiêu ngày?",
+       "options": [
+        "3 ngày",
+        "7 ngày",
+        "14 ngày trở lên",
+        "30 ngày"
+       ],
+       "answer": 2,
+       "explain": "Tiêu chảy cấp < 14 ngày; kéo dài ≥ 14 ngày."
+      },
+      {
+       "q": "Dấu hiệu nào thuộc nhóm \"mất nước nặng\"?",
+       "options": [
+        "Li bì hoặc khó đánh thức",
+        "Uống háo hức",
+        "Vật vã kích thích",
+        "Đi ngoài 3 lần"
+       ],
+       "answer": 0,
+       "explain": "Li bì/khó đánh thức là dấu hiệu mất nước nặng; vật vã, uống háo hức thuộc \"có mất nước\"."
+      },
+      {
+       "q": "Phác đồ B: lượng ORS cho trẻ trong 4 giờ đầu khoảng?",
+       "options": [
+        "25 ml/kg",
+        "75 ml/kg",
+        "150 ml/kg",
+        "10 ml/kg"
+       ],
+       "answer": 1,
+       "explain": "Khoảng 75 ml/kg trong 4 giờ, rồi đánh giá lại."
+      },
+      {
+       "q": "Trẻ 8 kg có mất nước. Lượng ORS ước tính trong 4 giờ là?",
+       "options": [
+        "200 ml",
+        "600 ml",
+        "1200 ml",
+        "80 ml"
+       ],
+       "answer": 1,
+       "explain": "75 ml/kg × 8 kg = 600 ml."
+      },
+      {
+       "q": "Theo phác đồ A, trẻ dưới 24 tháng cần uống thêm bao nhiêu sau mỗi lần đi ngoài?",
+       "options": [
+        "10–20 ml",
+        "50–100 ml",
+        "300–400 ml",
+        "Không cần uống thêm"
+       ],
+       "answer": 1,
+       "explain": "Dưới 24 tháng: 50–100 ml sau mỗi lần đi ngoài."
+      },
+      {
+       "q": "Liều kẽm cho trẻ từ 6 tháng tuổi trở lên bị tiêu chảy là?",
+       "options": [
+        "5 mg/ngày",
+        "10 mg/ngày",
+        "20 mg/ngày",
+        "50 mg/ngày"
+       ],
+       "answer": 2,
+       "explain": "Từ 6 tháng: 20 mg/ngày; dưới 6 tháng: 10 mg/ngày; trong 10–14 ngày."
+      },
+      {
+       "q": "Khi trẻ nôn trong lúc uống ORS, nên làm gì?",
+       "options": [
+        "Ngừng hẳn ORS",
+        "Chờ khoảng 10 phút rồi cho uống chậm hơn",
+        "Cho uống thật nhanh lượng lớn",
+        "Chuyển sang nước ngọt có ga"
+       ],
+       "answer": 1,
+       "explain": "Chờ khoảng 10 phút, sau đó tiếp tục cho uống từng thìa nhỏ, chậm hơn."
+      },
+      {
+       "q": "Về dinh dưỡng khi trẻ tiêu chảy, điều nào đúng?",
+       "options": [
+        "Nhịn ăn để ruột nghỉ",
+        "Pha loãng sữa",
+        "Tiếp tục bú mẹ và ăn bình thường, không pha loãng thức ăn",
+        "Chỉ cho uống nước cháo trắng 3 ngày"
+       ],
+       "answer": 2,
+       "explain": "Tiếp tục ăn và bú mẹ giúp phục hồi niêm mạc ruột và phòng suy dinh dưỡng."
+      },
+      {
+       "q": "Trường hợp nào tiêu chảy cần dùng kháng sinh theo chỉ định?",
+       "options": [
+        "Mọi trường hợp tiêu chảy",
+        "Phân có máu (lỵ) hoặc nghi tả",
+        "Trẻ đi ngoài 3 lần/ngày",
+        "Trẻ đang bú mẹ"
+       ],
+       "answer": 1,
+       "explain": "Không dùng kháng sinh thường quy; chỉ dùng khi có chỉ định như lỵ, nghi tả."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cn-van-ban-dieu-duong",
+   "courseId": "cap-nhat",
+   "position": 5,
+   "image": "img/cn-van-ban-dieu-duong.svg",
+   "status": "published",
+   "content": {
+    "vi": {
+     "title": "Thông tư & quy định điều dưỡng",
+     "summary": "Luật Khám bệnh, chữa bệnh 2023, giấy phép hành nghề, hoạt động điều dưỡng, an toàn người bệnh và tra cứu hiệu lực văn bản.",
+     "objectives": [
+      "Nắm các điểm chính của Luật Khám bệnh, chữa bệnh 2023 liên quan đến điều dưỡng",
+      "Hiểu yêu cầu về giấy phép hành nghề, thực hành và cập nhật kiến thức y khoa liên tục",
+      "Áp dụng Thông tư 31/2021/TT-BYT về hoạt động điều dưỡng trong bệnh viện",
+      "Thực hiện báo cáo sự cố y khoa và kiểm soát nhiễm khuẩn theo quy định",
+      "Tra cứu, kiểm tra hiệu lực văn bản trên thuvienphapluat.vn và cổng chính thức"
+     ],
+     "sections": [
+      {
+       "heading": "Luật Khám bệnh, chữa bệnh 15/2023/QH15",
+       "points": [
+        "Có hiệu lực từ 01/01/2024, thay thế Luật năm 2009.",
+        "Điều dưỡng là một trong các chức danh chuyên môn phải có giấy phép hành nghề.",
+        "Người hành nghề có trách nhiệm cập nhật kiến thức y khoa liên tục; cơ sở khám bệnh, chữa bệnh phải tạo điều kiện cho việc này.",
+        "Lộ trình kiểm tra đánh giá năng lực hành nghề: người đề nghị cấp giấy phép chức danh điều dưỡng từ 01/01/2024 đến hết 31/12/2027 chưa phải kiểm tra; Hội đồng Y khoa Quốc gia kiểm tra năng lực đối với điều dưỡng từ 01/01/2028."
+       ]
+      },
+      {
+       "heading": "Nghị định 96/2023/NĐ-CP và Thông tư 32/2023/TT-BYT",
+       "points": [
+        "Nghị định 96/2023/NĐ-CP (ban hành 30/12/2023) quy định chi tiết Luật: cấp giấy phép hành nghề, thời gian thực hành, điều kiện hoạt động…",
+        "Thời gian thực hành để cấp giấy phép hành nghề đối với điều dưỡng là 06 tháng.",
+        "Thông tư 32/2023/TT-BYT: phạm vi hành nghề của điều dưỡng quy định tại Phụ lục XII; quy định về trực khám bệnh, chữa bệnh.",
+        "Điều dưỡng chỉ thực hiện kỹ thuật trong phạm vi hành nghề được phép và theo phân công của cơ sở."
+       ]
+      },
+      {
+       "heading": "Hoạt động điều dưỡng trong bệnh viện – Thông tư 31/2021/TT-BYT",
+       "points": [
+        "Nhiệm vụ chuyên môn chăm sóc gồm: tiếp nhận và nhận định người bệnh; xác định và thực hiện can thiệp chăm sóc; đánh giá kết quả can thiệp.",
+        "Phân cấp chăm sóc: cấp I (người bệnh nặng, nguy kịch, phụ thuộc hoàn toàn vào điều dưỡng), cấp II, cấp III (tự thực hiện phần lớn hoạt động cá nhân dưới hướng dẫn).",
+        "Hệ thống tổ chức: Hội đồng điều dưỡng (trên 50% thành viên là điều dưỡng, hộ sinh), phòng điều dưỡng, điều dưỡng trưởng khoa.",
+        "Tiêu chuẩn chức danh nghề nghiệp: Thông tư 02/2025/TT-BYT. Chuẩn năng lực: Quyết định 1352/QĐ-BYT (2012) và chuẩn năng lực cử nhân điều dưỡng Quyết định 3474/QĐ-BYT (2022)."
+       ]
+      },
+      {
+       "heading": "An toàn người bệnh và kiểm soát nhiễm khuẩn",
+       "points": [
+        "Thông tư 43/2018/TT-BYT: sự cố y khoa là tình huống không mong muốn trong chẩn đoán, chăm sóc, điều trị, không do diễn biến bệnh lý hay cơ địa người bệnh.",
+        "Báo cáo sự cố gồm báo cáo tự nguyện và bắt buộc; sự cố nghiêm trọng phải báo cáo trước bằng điện thoại trong vòng 01 giờ kể từ khi phát hiện.",
+        "Mục đích báo cáo là học hỏi, phòng ngừa – không nhằm quy lỗi cá nhân.",
+        "Thông tư 16/2018/TT-BYT: cơ sở từ 150 giường kế hoạch trở lên thành lập khoa kiểm soát nhiễm khuẩn; mọi nhân viên tuân thủ phòng ngừa chuẩn, vệ sinh tay.",
+        "Thông tư 51/2017/TT-BYT: chuẩn bị hộp chống phản vệ, khai thác tiền sử dị ứng trước khi dùng thuốc."
+       ]
+      },
+      {
+       "heading": "Tra cứu và theo dõi hiệu lực văn bản",
+       "points": [
+        "Trên thuvienphapluat.vn, mở văn bản và xem các mục: Tình trạng hiệu lực, Văn bản liên quan, Lược đồ (văn bản bị sửa đổi, thay thế, hướng dẫn).",
+        "Phân biệt ngày ban hành và ngày có hiệu lực; chú ý văn bản hợp nhất và văn bản sửa đổi, bổ sung.",
+        "Đối chiếu bản chính thức trên Cổng thông tin Chính phủ (vanban.chinhphu.vn), Cơ sở dữ liệu quốc gia về văn bản pháp luật và Cổng thông tin Bộ Y tế.",
+        "Khi văn bản thay đổi: cập nhật quy trình khoa, tổ chức phổ biến và lưu bằng chứng đào tạo."
+       ]
+      }
+     ],
+     "selfCheck": [
+      {
+       "q": "Luật Khám bệnh, chữa bệnh 2023 có hiệu lực từ ngày nào?",
+       "a": "01/01/2024."
+      },
+      {
+       "q": "Thời gian thực hành để cấp giấy phép hành nghề điều dưỡng?",
+       "a": "06 tháng (Nghị định 96/2023/NĐ-CP)."
+      },
+      {
+       "q": "Ba nhiệm vụ chuyên môn chăm sóc theo Thông tư 31/2021/TT-BYT?",
+       "a": "Tiếp nhận và nhận định người bệnh; xác định và thực hiện can thiệp chăm sóc; đánh giá kết quả can thiệp."
+      }
+     ],
+     "cases": [
+      {
+       "q": "Điều dưỡng phát hiện mình đã tiêm nhầm thuốc cho người bệnh, hiện người bệnh chưa có biểu hiện bất thường. Việc làm đúng là gì?",
+       "options": [
+        "Theo dõi sát người bệnh, báo ngay bác sĩ và điều dưỡng trưởng, báo cáo sự cố theo quy định",
+        "Không nói với ai vì người bệnh chưa có biểu hiện",
+        "Sửa lại hồ sơ cho khớp",
+        "Chờ đến cuối tháng tổng hợp báo cáo"
+       ],
+       "answer": 0,
+       "explain": "An toàn người bệnh là ưu tiên: theo dõi, báo cáo ngay để xử trí kịp thời; báo cáo sự cố theo Thông tư 43/2018/TT-BYT để phòng ngừa lặp lại. Không được sửa hồ sơ."
+      }
+     ],
+     "activities": [
+      {
+       "type": "match",
+       "title": "Ghép văn bản với nội dung chính",
+       "pairs": [
+        {
+         "a": "Luật 15/2023/QH15",
+         "b": "Khám bệnh, chữa bệnh – hiệu lực 01/01/2024"
+        },
+        {
+         "a": "Thông tư 32/2023/TT-BYT",
+         "b": "Phạm vi hành nghề điều dưỡng (Phụ lục XII)"
+        },
+        {
+         "a": "Thông tư 31/2021/TT-BYT",
+         "b": "Hoạt động điều dưỡng trong bệnh viện"
+        },
+        {
+         "a": "Thông tư 43/2018/TT-BYT",
+         "b": "Phòng ngừa, báo cáo sự cố y khoa"
+        },
+        {
+         "a": "Thông tư 16/2018/TT-BYT",
+         "b": "Kiểm soát nhiễm khuẩn"
+        },
+        {
+         "a": "Thông tư 51/2017/TT-BYT",
+         "b": "Phòng, chẩn đoán và xử trí phản vệ"
+        }
+       ]
+      },
+      {
+       "type": "order",
+       "title": "Sắp xếp nhiệm vụ chuyên môn chăm sóc (TT 31/2021)",
+       "items": [
+        "Tiếp nhận và nhận định người bệnh",
+        "Xác định và thực hiện can thiệp chăm sóc",
+        "Đánh giá kết quả can thiệp"
+       ]
+      },
+      {
+       "type": "flash",
+       "title": "Thẻ ghi nhớ – Văn bản pháp lý",
+       "cards": [
+        {
+         "front": "Thời gian thực hành để cấp giấy phép điều dưỡng",
+         "back": "06 tháng (Nghị định 96/2023/NĐ-CP)."
+        },
+        {
+         "front": "Kiểm tra năng lực điều dưỡng bắt đầu từ",
+         "back": "01/01/2028 (Hội đồng Y khoa Quốc gia)."
+        },
+        {
+         "front": "Sự cố nghiêm trọng báo cáo trong",
+         "back": "01 giờ kể từ khi phát hiện, trước bằng điện thoại."
+        },
+        {
+         "front": "Mục đích báo cáo sự cố",
+         "back": "Học hỏi, phòng ngừa – không quy lỗi cá nhân."
+        },
+        {
+         "front": "Trước khi trích dẫn văn bản",
+         "back": "Luôn kiểm tra tình trạng hiệu lực."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "youtubeId": "Ypvka8MWfY0",
+       "title": "Những điểm mới trong Luật Khám bệnh, chữa bệnh (sửa đổi) năm 2023",
+       "channel": "Trung tâm Truyền thông GDSK Trung ương – Bộ Y tế",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "jXH3HDNR7JI",
+       "title": "Quy định chi tiết thời gian thực hành để cấp giấy phép hành nghề",
+       "channel": "Báo Sức khỏe & Đời sống",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "Cilkp3j218M",
+       "title": "Hướng dẫn phòng ngừa sự cố y khoa (Thông tư 43/2018/TT-BYT)",
+       "channel": "Bệnh viện Đa khoa Quốc tế Hải Phòng",
+       "lang": "vi"
+      },
+      {
+       "youtubeId": "IOvIIoisnEY",
+       "title": "Cải thiện giao tiếp và bàn giao bằng SBAR",
+       "channel": "The Network",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "5MLt1G3nDMo",
+       "title": "Cách bàn giao người bệnh theo SBAR",
+       "channel": "Nurse Zara",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      },
+      {
+       "youtubeId": "6ZwwO007IRw",
+       "title": "Vệ sinh tay theo hướng dẫn WHO",
+       "channel": "Q world Medical Education",
+       "note": "Tiếng Anh",
+       "lang": "en"
+      }
+     ],
+     "references": [
+      {
+       "code": "Luật 15/2023/QH15",
+       "title": "Luật Khám bệnh, chữa bệnh 2023",
+       "date": "Hiệu lực 01/01/2024",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Luat-15-2023-QH15-kham-benh-chua-benh-372143.aspx"
+      },
+      {
+       "code": "Nghị định 96/2023/NĐ-CP",
+       "title": "Quy định chi tiết Luật Khám bệnh, chữa bệnh (giấy phép hành nghề, thời gian thực hành…)",
+       "date": "Ban hành 30/12/2023",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-96-2023-ND-CP-huong-dan-Luat-Kham-benh-chua-benh-583328.aspx"
+      },
+      {
+       "code": "Thông tư 32/2023/TT-BYT",
+       "title": "Hướng dẫn Luật Khám bệnh, chữa bệnh – phạm vi hành nghề điều dưỡng (Phụ lục XII)",
+       "date": "Ban hành 31/12/2023",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-32-2023-TT-BYT-huong-dan-Luat-Kham-benh-chua-benh-593360.aspx"
+      },
+      {
+       "code": "Thông tư 31/2021/TT-BYT",
+       "title": "Quy định hoạt động điều dưỡng trong bệnh viện",
+       "date": "Ban hành 28/12/2021",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-31-2021-TT-BYT-hoat-dong-dieu-duong-trong-benh-vien-499198.aspx"
+      },
+      {
+       "code": "Thông tư 02/2025/TT-BYT",
+       "title": "Mã số, tiêu chuẩn chức danh nghề nghiệp điều dưỡng, hộ sinh",
+       "date": "Áp dụng từ 2025",
+       "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Thong-tu-02-2025-TT-BYT-ma-so-tieu-chuan-chuc-danh-nghe-nghiep-dieu-duong-ho-sinh-639380.aspx"
+      },
+      {
+       "code": "Quyết định 1352/QĐ-BYT",
+       "title": "Chuẩn năng lực cơ bản của Điều dưỡng Việt Nam (3 lĩnh vực, 25 tiêu chuẩn, 110 tiêu chí)",
+       "date": "Ban hành 24/04/2012",
+       "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Quyet-dinh-1352-QD-BYT-2022-tai-lieu-Chuan-nang-luc-co-ban-cua-Dieu-duong-Viet-Nam-426515.aspx"
+      },
+      {
+       "code": "Quyết định 3474/QĐ-BYT",
+       "title": "Chuẩn năng lực cơ bản của Cử nhân Điều dưỡng Việt Nam (5 lĩnh vực, 19 tiêu chuẩn, 73 tiêu chí)",
+       "date": "Ban hành 28/12/2022",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3474-QD-BYT-2022-Chuan-nang-luc-co-ban-cua-Cu-nhan-Dieu-duong-Viet-Nam-548413.aspx"
+      },
+      {
+       "code": "Thông tư 43/2018/TT-BYT",
+       "title": "Hướng dẫn phòng ngừa sự cố y khoa trong cơ sở khám bệnh, chữa bệnh",
+       "date": "Hiệu lực 01/03/2019",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-43-2018-TT-BYT-huong-dan-phong-ngua-su-co-y-khoa-trong-co-so-kham-benh-chua-benh-366845.aspx"
+      },
+      {
+       "code": "Thông tư 16/2018/TT-BYT",
+       "title": "Quy định về kiểm soát nhiễm khuẩn trong cơ sở khám bệnh, chữa bệnh",
+       "date": "Hiệu lực 01/10/2018",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-16-2018-TT-BYT-quy-dinh-ve-kiem-soat-nhiem-khuan-trong-co-so-kham-benh-chua-benh-389675.aspx"
+      },
+      {
+       "code": "Thông tư 51/2017/TT-BYT",
+       "title": "Hướng dẫn phòng, chẩn đoán và xử trí phản vệ",
+       "date": "Hiệu lực 15/02/2018",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-51-2017-TT-BYT-huong-dan-phong-chan-doan-va-xu-tri-phan-ve-320095.aspx"
+      },
+      {
+       "code": "Quyết định 3671/QĐ-BYT",
+       "title": "Các hướng dẫn kiểm soát nhiễm khuẩn (phòng ngừa chuẩn, vệ sinh tay, tiêm an toàn…)",
+       "date": "Ban hành 27/09/2012",
+       "url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3671-QD-BYT-2012-Huong-dan-kiem-soat-nhiem-khuan-205394.aspx"
+      },
+      {
+       "title": "PubMed – nghiên cứu mới",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nursing%20regulation%20OR%20patient%20safety%20incident%20reporting%20nursing"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Luật Khám bệnh, chữa bệnh số 15/2023/QH15 có hiệu lực từ ngày nào?",
+       "options": [
+        "01/07/2023",
+        "01/01/2024",
+        "01/01/2025",
+        "01/01/2028"
+       ],
+       "answer": 1,
+       "explain": "Luật có hiệu lực từ 01/01/2024."
+      },
+      {
+       "q": "Theo Luật 2023, điều dưỡng có phải có giấy phép hành nghề không?",
+       "options": [
+        "Không bắt buộc",
+        "Có – điều dưỡng là chức danh phải có giấy phép hành nghề",
+        "Chỉ điều dưỡng trưởng mới cần",
+        "Chỉ khi làm ở cơ sở tư nhân"
+       ],
+       "answer": 1,
+       "explain": "Điều dưỡng thuộc các chức danh phải có giấy phép hành nghề."
+      },
+      {
+       "q": "Hội đồng Y khoa Quốc gia bắt đầu kiểm tra đánh giá năng lực hành nghề đối với điều dưỡng từ ngày nào?",
+       "options": [
+        "01/01/2024",
+        "01/01/2026",
+        "01/01/2028",
+        "Không có lộ trình"
+       ],
+       "answer": 2,
+       "explain": "Từ 01/01/2028; giai đoạn 2024–2027 chưa phải kiểm tra."
+      },
+      {
+       "q": "Thời gian thực hành để cấp giấy phép hành nghề đối với chức danh điều dưỡng là?",
+       "options": [
+        "03 tháng",
+        "06 tháng",
+        "09 tháng",
+        "12 tháng"
+       ],
+       "answer": 1,
+       "explain": "Điều dưỡng, hộ sinh, kỹ thuật y: 06 tháng."
+      },
+      {
+       "q": "Phạm vi hành nghề của điều dưỡng được quy định tại đâu?",
+       "options": [
+        "Phụ lục XII Thông tư 32/2023/TT-BYT",
+        "Thông tư 51/2017/TT-BYT",
+        "Quyết định 4121/QĐ-BYT",
+        "Không có quy định"
+       ],
+       "answer": 0,
+       "explain": "Thông tư 32/2023/TT-BYT, Phụ lục XII."
+      },
+      {
+       "q": "Văn bản quy định hoạt động điều dưỡng trong bệnh viện hiện hành là?",
+       "options": [
+        "Thông tư 31/2021/TT-BYT",
+        "Thông tư 43/2018/TT-BYT",
+        "Thông tư 16/2018/TT-BYT",
+        "Nghị định 96/2023/NĐ-CP"
+       ],
+       "answer": 0,
+       "explain": "Thông tư 31/2021/TT-BYT quy định hoạt động điều dưỡng trong bệnh viện."
+      },
+      {
+       "q": "Người bệnh nặng, nguy kịch, phụ thuộc hoàn toàn vào điều dưỡng thuộc cấp chăm sóc nào?",
+       "options": [
+        "Cấp I",
+        "Cấp II",
+        "Cấp III",
+        "Không phân cấp"
+       ],
+       "answer": 0,
+       "explain": "Cấp I theo Thông tư 31/2021/TT-BYT."
+      },
+      {
+       "q": "Theo Thông tư 43/2018/TT-BYT, sự cố y khoa nghiêm trọng phải báo cáo trước bằng điện thoại trong thời hạn?",
+       "options": [
+        "01 giờ kể từ khi phát hiện",
+        "24 giờ",
+        "07 ngày",
+        "Cuối tháng"
+       ],
+       "answer": 0,
+       "explain": "Sự cố nghiêm trọng: báo cáo bằng điện thoại trong 01 giờ."
+      },
+      {
+       "q": "Mục đích chính của báo cáo sự cố y khoa là?",
+       "options": [
+        "Quy lỗi và xử phạt cá nhân",
+        "Học hỏi, phòng ngừa sự cố lặp lại",
+        "Giảm thưởng của khoa",
+        "Lưu trữ cho đủ hồ sơ"
+       ],
+       "answer": 1,
+       "explain": "Báo cáo sự cố hướng tới văn hóa an toàn và phòng ngừa."
+      },
+      {
+       "q": "Trước khi trích dẫn một thông tư trong quy trình khoa, cần làm gì?",
+       "options": [
+        "Kiểm tra tình trạng hiệu lực và văn bản sửa đổi, thay thế",
+        "Chỉ cần nhớ số hiệu",
+        "Dùng bản photo cũ",
+        "Hỏi đồng nghiệp là đủ"
+       ],
+       "answer": 0,
+       "explain": "Văn bản có thể đã bị sửa đổi/thay thế – kiểm tra hiệu lực trên nguồn chính thức."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
